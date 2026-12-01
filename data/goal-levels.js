@@ -595,38 +595,6 @@ window.GOAL_LEVELS = {
       "ink": "#472c1f"
     }
   },
-  "85383554": {
-    "name": "Stereo Extremeness",
-    "publisher": "vortrox",
-    "difficulty": "Extreme",
-    "rating": 27.53,
-    "aredlPosition": 552,
-    "levelId": 85383554,
-    "description": "Stereo Madness may not be so easy after all... >:)",
-    "requirementPercent": 100,
-    "videoUrl": "https://www.youtube.com/watch?v=4EEg4iXbay8",
-    "gd": {
-      "length": "Long",
-      "objects": 43986,
-      "gameVersion": "2.1",
-      "inGameDifficulty": "Extreme Demon",
-      "stars": 10
-    },
-    "thumbnailUrl": "https://i.ytimg.com/vi/4EEg4iXbay8/maxresdefault.jpg",
-    "palette": {
-      "accent": "#f91f1f",
-      "deep": "#3e0f0f",
-      "wash": "#fbf2f2",
-      "mist": "#f3e2e2",
-      "onAccent": "#ffffff",
-      "ink": "#471f1f"
-    },
-    "writeup": {
-      "text": "Stereo Madness, super-buffed. Vortrox turned the game's first level into an extreme for a November 2022 YouTube video. It keeps most of the layout but adds precise timings, fake spikes, invisible platforms and a hard robot section in the second half. When the video blew up, he spent six months decorating it with Gepsoni4, xVainaja, Voxicat, AudieoVisual and Tricipital, in glowing purple and pink with monsters built out of blocks. Though he'd never beaten an extreme, he then spent four more months verifying it himself, finishing in October 2023 after 55,129 attempts. The decorated version replaced the openly hack-verified original, which Esoteric Hydra had already beaten for real.",
-      "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/Stereo_Extremeness"
-    }
-  },
   "86407629": {
     "name": "Tidal Wave",
     "publisher": "OniLinkGD",
