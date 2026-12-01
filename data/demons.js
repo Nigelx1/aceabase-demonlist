@@ -140,7 +140,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 240
+    "aredlPosition": 239
   },
   {
     "id": 42584142,
@@ -453,7 +453,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 544
+    "aredlPosition": 546
   },
   {
     "id": 72082021,
@@ -492,7 +492,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 571
+    "aredlPosition": 573
   },
   {
     "id": 38235367,
@@ -525,7 +525,7 @@ window.DEMONS = [
       "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon"
     },
-    "aredlPosition": 579
+    "aredlPosition": 581
   },
   {
     "id": 27580467,
@@ -564,7 +564,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 643
+    "aredlPosition": 645
   },
   {
     "id": 33387622,
@@ -603,7 +603,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 673
+    "aredlPosition": 675
   },
   {
     "id": 26133601,
@@ -641,7 +641,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 720
+    "aredlPosition": 722
   },
   {
     "id": 35448603,
@@ -680,14 +680,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 776
+    "aredlPosition": 779
   },
   {
     "id": 59933468,
     "position": 18,
     "name": "Fusion Z",
     "difficulty": "Extreme",
-    "rating": 24.51,
+    "rating": 24.52,
     "publisher": "PlebKIngdom",
     "creators": [
       "PlebKIngdom"
@@ -718,7 +718,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 822
+    "aredlPosition": 825
   },
   {
     "id": 10565740,
@@ -797,7 +797,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 873
+    "aredlPosition": 876
   },
   {
     "id": 48175126,
@@ -836,7 +836,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 878
+    "aredlPosition": 881
   },
   {
     "id": 89976481,
@@ -874,7 +874,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1156
+    "aredlPosition": 1162
   },
   {
     "id": 24301797,
@@ -912,7 +912,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1244
+    "aredlPosition": 1250
   },
   {
     "id": 30219145,
@@ -951,7 +951,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1418
+    "aredlPosition": 1423
   },
   {
     "id": 71728635,
@@ -989,7 +989,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1465
+    "aredlPosition": 1470
   },
   {
     "id": 69010770,
@@ -1028,7 +1028,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1484
+    "aredlPosition": 1489
   },
   {
     "id": 81257586,
@@ -1067,7 +1067,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1513
+    "aredlPosition": 1518
   },
   {
     "id": 3979721,
@@ -1119,7 +1119,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1537
+    "aredlPosition": 1543
   },
   {
     "id": 119259720,
@@ -1157,14 +1157,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1598
+    "aredlPosition": 1608
   },
   {
     "id": 81148582,
     "position": 29,
     "name": "Sweater Weather",
     "difficulty": "Extreme",
-    "rating": 20.39,
+    "rating": 20.4,
     "publisher": "VelYT",
     "creators": [
       "VelYT"
@@ -1203,7 +1203,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1630
+    "aredlPosition": 1638
   },
   {
     "id": 61079355,
@@ -1248,7 +1248,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1632
+    "aredlPosition": 1640
   },
   {
     "id": 114933189,
@@ -1292,14 +1292,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1634
+    "aredlPosition": 1642
   },
   {
     "id": 72211008,
     "position": 32,
     "name": "Dragonlocked",
     "difficulty": "Insane",
-    "rating": 20.09,
+    "rating": 20.11,
     "publisher": "FrostDragonGD",
     "creators": [
       "FrostDragonGD"
@@ -1324,7 +1324,7 @@ window.DEMONS = [
       "gameVersion": "2.1",
       "inGameDifficulty": "Insane Demon"
     },
-    "aredlPosition": null
+    "aredlPosition": 1606
   },
   {
     "id": 80575901,
@@ -1363,7 +1363,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1645
+    "aredlPosition": 1653
   },
   {
     "id": 81043147,
@@ -1661,7 +1661,7 @@ window.DEMONS = [
     "position": 41,
     "name": "Invisible Deadlocked",
     "difficulty": "Insane",
-    "rating": 18.64,
+    "rating": 18.65,
     "publisher": "KrmaL",
     "creators": [
       "KrmaL"
@@ -1771,7 +1771,7 @@ window.DEMONS = [
     "position": 44,
     "name": "Dark Travel",
     "difficulty": "Insane",
-    "rating": 16.95,
+    "rating": 16.94,
     "publisher": "JonathanGD",
     "creators": [
       "JonathanGD"
@@ -1888,7 +1888,7 @@ window.DEMONS = [
     "position": 47,
     "name": "Dream Travel",
     "difficulty": "Insane",
-    "rating": 16.79,
+    "rating": 16.8,
     "publisher": "SuprianGD ",
     "creators": [
       "SuprianGD "
