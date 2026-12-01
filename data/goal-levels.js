@@ -382,38 +382,6 @@ window.GOAL_LEVELS = {
       "url": "https://geometrydash.wiki.gg/wiki/Astral_Divinity"
     }
   },
-  "59075347": {
-    "name": "Tartarus",
-    "publisher": "ItzDolphy",
-    "difficulty": "Extreme",
-    "rating": 35.1,
-    "aredlPosition": 113,
-    "levelId": 59075347,
-    "description": "By Riot and more.",
-    "requirementPercent": 100,
-    "videoUrl": "https://www.youtube.com/watch?v=8G-WZauz98M",
-    "gd": {
-      "length": "Long",
-      "objects": 43364,
-      "gameVersion": "2.2",
-      "inGameDifficulty": "Extreme Demon",
-      "stars": 10
-    },
-    "thumbnailUrl": "https://i.ytimg.com/vi/8G-WZauz98M/maxresdefault.jpg",
-    "palette": {
-      "accent": "#f91f1f",
-      "deep": "#3e0f0f",
-      "wash": "#fbf2f2",
-      "mist": "#f3e2e2",
-      "onAccent": "#ffffff",
-      "ink": "#471f1f"
-    },
-    "writeup": {
-      "text": "A descent into the underworld. Riot's hellish 1.9-style megacollab, co-hosted by Aurorus, is packed with extremely tight orb spam, ship and swing-copter sections. It began as the impossible level Silent Akbar, and in 2018 Riot openly hack-verified it to challenge the community. Dolphy verified it in January 2020 after more than 61,000 attempts, and it reigned at #1 for 527 days - though whether his run was clean was never settled, and most of the community now sees Mullsy, the second player to beat it, as the real verifier.",
-      "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/Tartarus"
-    }
-  },
   "68668045": {
     "name": "Congregation",
     "publisher": "Presta",
