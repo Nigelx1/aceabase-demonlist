@@ -40,7 +40,6 @@ window.GOALS = [
   { player: "Dihmaster500", levelId: 76962930, best: 39, segments: [[80, 100]] }, // Sakupen Circles
   { player: "Dihmaster500", levelId: 52374843, best: 29, segments: [[75, 100]] }, // Zodiac
   { player: "Dihmaster500", levelId: 68848817, best: 20, segments: [[61, 100]] }, // moment
-  { player: "Dihmaster500", levelId: 58825144, best: 9 }, // xo
   { player: "Dihmaster500", levelId: 85383554, best: 9 }, // Stereo Extremeness
   { player: "Dihmaster500", levelId: 82172844, best: 44, segments: [[80, 100]] }, // Cobwebs
   { player: "Dihmaster500", levelId: 23262780, best: 81, segments: [[28, 100]], note: "only 900 att so far" }, // Sakupen Hell

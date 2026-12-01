@@ -382,43 +382,6 @@ window.GOAL_LEVELS = {
       "url": "https://geometrydash.wiki.gg/wiki/Astral_Divinity"
     }
   },
-  "58825144": {
-    "name": "xo",
-    "publisher": "KrmaL",
-    "difficulty": "Extreme",
-    "rating": 29.62,
-    "aredlPosition": 420,
-    "levelId": 58825144,
-    "description": "stream vertigo",
-    "requirementPercent": 100,
-    "videoUrl": "https://www.youtube.com/watch?v=a-uqLbFkCaE",
-    "gd": {
-      "length": "XL",
-      "objects": 37838,
-      "gameVersion": "2.1",
-      "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
-      "song": {
-        "id": "766165",
-        "name": "XO (Eden Cover & Remake)",
-        "artist": "aaronmusslewhite"
-      }
-    },
-    "thumbnailUrl": "https://i.ytimg.com/vi/a-uqLbFkCaE/maxresdefault.jpg",
-    "palette": {
-      "accent": "#0ea0a0",
-      "deep": "#0f3e3e",
-      "wash": "#f2fbfb",
-      "mist": "#e2f3f3",
-      "onAccent": "#ffffff",
-      "ink": "#1f4747"
-    },
-    "writeup": {
-      "text": "Hugs and kisses, in grayscale. KrmaL's 1.0-style level is almost all basic blocks and pulse triggers - gray structures, black voids, and the X and O of its name, built into the layout and pulsing off the blue orbs. The gameplay syncs closely to Aaron Musslewhite's cover of EDEN's XO, and its dash orb at 3% is infamous. A full-time student, KrmaL couldn't really grind it until winter break, then verified it himself in December 2019, more than two years after he began building. Its bare decoration sparked arguments over whether it deserved a rating, yet it took second for Best Extreme Demon at the Geometry Dash 2020 Awards.",
-      "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/xo"
-    }
-  },
   "59075347": {
     "name": "Tartarus",
     "publisher": "ItzDolphy",
@@ -707,7 +670,7 @@ window.GOAL_LEVELS = {
     "difficulty": "Insane",
     "rating": null,
     "levelId": 115157857,
-    "description": "For a level called \"ChillHome,\" the uploading process wasn't chill at all lol. Verified by HowlingBolt.",
+    "description": "For a level called ChillHome the uploading process wasnt chill lol, verified by HowlingBolt",
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=7j1JSTXHbrY",
     "gd": {
@@ -774,10 +737,10 @@ window.GOAL_LEVELS = {
     "description": "Insane Demon version of Solar Flare",
     "requirementPercent": 100,
     "gd": {
+      "inGameDifficulty": "Insane",
       "length": "Long",
       "objects": 63250,
       "gameVersion": "2.2",
-      "inGameDifficulty": "Insane",
       "stars": 0,
       "song": {
         "id": "493898",
