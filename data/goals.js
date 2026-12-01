@@ -33,7 +33,7 @@ window.GOALS = [
   { player: "ace", levelId: 42584142, best: null, segments: [[67, 85], [71, 92], [75, 93], [80, 96], [88, 100]], note: "75–93 twice." }, // Bloodlust
   { player: "ace", levelId: 26681070, best: 38, segments: [[20, 45]] }, // Sonic Wave (on the list)
   { player: "ace", levelId: 58811846, best: 79, segments: [[74, 100]] }, // Astral Divinity
-  { player: "Dihmaster500", levelId: 27690100, best: 76, segments: [[41, 93], [67, 100]] }, // Slaughterhouse
+  { player: "Dihmaster500", levelId: 27690100, best: 76, segments: [[23, 84], [41, 93], [50, 100]] }, // Slaughterhouse
   { player: "Dihmaster500", levelId: 86407629, best: 25 }, // Tidal Wave
   { player: "Dihmaster500", levelId: 120012581, best: 8, note: "83-100" }, // Defeated Circles
   { player: "Dihmaster500", levelId: 76962930, best: 39, segments: [[80, 100]] }, // Sakupen Circles
