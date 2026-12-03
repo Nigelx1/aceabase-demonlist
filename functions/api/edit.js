@@ -48,7 +48,8 @@ async function robtopAnswers(ops, manual = {}) {
   const got = await Promise.all(ids.map(async (id) => {
     const answer = robtop.forEdit(id, await robtop.ask(id));
     // a hand-typed entry only for a level the servers say doesn't exist
-    if (manual[id] && answer !== null && answer.trim() === "-1") return [id, robtop.manualAnswer(id, manual[id])];
+    // ("-1", or no answer at all: hidden levels come back either way)
+    if (manual[id] && (answer === null || answer.trim() === "-1")) return [id, robtop.manualAnswer(id, manual[id])];
     return [id, answer];
   }));
   const out = Object.fromEntries(got.filter(([, answer]) => answer !== null));

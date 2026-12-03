@@ -470,7 +470,7 @@
     if (res.status !== 200) {
       var failed = rated ? rated.found(id, null, res.status) : "";
       say(box, "err", errorText(res));
-      if (res.status === 404 && !/deleted/.test(errorText(res))) manualForm(box, id);
+      if ((res.status === 404 || res.status === 502) && !/deleted/.test(errorText(res))) manualForm(box, id);
       return failed;
     }
     var lv = res.data;
