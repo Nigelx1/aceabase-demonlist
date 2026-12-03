@@ -43,13 +43,17 @@ const LOOKS_UP = new Set(["add_unrated", "add_record", "set_grind"]);
 
 // RobTop's answers for the levels the ops look up, {level id: answer}, or null
 // when there are none to send. One request per level, all at once.
-async function robtopAnswers(ops, manual = {}) {
+async function robtopAnswers(ops, manual = {}, typed = []) {
   const ids = [...new Set(ops.filter((o) => LOOKS_UP.has(o.op)).map((o) => o.level))];
   const got = await Promise.all(ids.map(async (id) => {
     const answer = robtop.forEdit(id, await robtop.ask(id));
     // a hand-typed entry only for a level the servers say doesn't exist
-    // ("-1", or no answer at all: hidden levels come back either way)
-    if (manual[id] && (answer === null || answer.trim() === "-1")) return [id, robtop.manualAnswer(id, manual[id])];
+    // ("-1", or no answer at all: hidden levels come back either way); the
+    // payload's "manual" tells the runner which ids those are
+    if (manual[id] && (answer === null || answer.trim() === "-1")) {
+      typed.push(id);
+      return [id, robtop.manualAnswer(id, manual[id])];
+    }
     return [id, answer];
   }));
   const out = Object.fromEntries(got.filter(([, answer]) => answer !== null));
@@ -93,8 +97,10 @@ export async function onRequestPost({ request, env }) {
   const requestId = randomHex(8);
   const payload = { requestId, editor: editor.name, role: editor.role, ops };
   if (editor.owner) payload.owner = true; // the mod team edits (OWNER_ONLY); apply-edit.py checks it again
-  const gd = await robtopAnswers(ops, manual); // for the runner, which RobTop's servers turn away
+  const typed = [];
+  const gd = await robtopAnswers(ops, manual, typed); // for the runner, which RobTop's servers turn away
   if (gd) payload.gd = gd;
+  if (typed.length) payload.manual = typed; // hand-typed levels: the runner skips gdbrowser for them
   try {
     await dispatchEdit(env, payload);
   } catch (e) {

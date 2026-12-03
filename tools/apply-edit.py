@@ -359,7 +359,7 @@ def validate(p):
     """The payload, checked against the contract and normalised (level -> int id)."""
     if not isinstance(p, dict):
         raise Refuse("the payload isn't a JSON object")
-    extra = set(p) - {"requestId", "editor", "role", "owner", "ops", "gd", "dryRun", "upkeep"}
+    extra = set(p) - {"requestId", "editor", "role", "owner", "ops", "gd", "manual", "dryRun", "upkeep"}
     if extra:
         raise Refuse(f"unknown payload field(s): {', '.join(sorted(map(show, extra)))}")
     if not isinstance(p.get("requestId"), str) or not re.fullmatch(r"[0-9a-f]{16}", p["requestId"]):
@@ -468,8 +468,20 @@ def validate(p):
             or not all(k in levels and isinstance(v, str) and 1 <= len(v) <= MAX_ANSWER for k, v in gd.items())):
         raise Refuse(f"gd must be RobTop's answers about this edit's levels: {{level id: answer}}, at most 10, "
                      f"each 1-{MAX_ANSWER} characters, got {show(gd)}")
+    # The levels typed by hand on the mod page (hidden/blacklisted: every outside
+    # look-up says "no such level"). The Function marks one only when RobTop's
+    # servers said -1 or didn't answer, and its answer in gd is the hand-typed one.
+    manual = p.get("manual", [])
+    if (not isinstance(manual, list) or len(manual) > 10
+            or not all(isinstance(x, int) and not isinstance(x, bool) and str(x) in gd for x in manual)):
+        raise Refuse(f"manual must be the ids of this edit's hand-typed levels, each with an answer in gd, got {show(manual)}")
     return {"requestId": p["requestId"], "editor": editor, "role": role, "owner": owner, "ops": out, "gd": dict(gd),
-            "dryRun": bool(p.get("dryRun")), "upkeep": bool(p.get("upkeep"))}
+            "manual": list(manual), "dryRun": bool(p.get("dryRun")), "upkeep": bool(p.get("upkeep"))}
+
+
+# Hand-typed level ids for this run (the payload's "manual"): their look-ups skip
+# gdbrowser, which says "no such level" for them, and read the edit's answer.
+MANUAL = set()
 
 
 # --- reading and writing the data files ---------------------------------------
@@ -600,6 +612,9 @@ def gdbrowser_level(lid):
     """gdbrowser's level JSON for lid: a dict, -1 (no such level) or None (no answer).
     When gdbrowser doesn't answer, RobTop's servers or GDHistory stand in (gd_servers).
     The tests stub curl and gd_servers."""
+    if lid in MANUAL:  # typed by hand: gdbrowser says -1; the edit's answer stands in
+        gb = gd_servers(lid)
+        return gb if isinstance(gb, dict) or gb == -1 else None
     gb = curl_json(f"https://gdbrowser.com/api/level/{lid}")
     if not isinstance(gb, dict) and gb != -1:  # gdbrowser didn't answer: RobTop's servers
         gb = gd_servers(lid)
@@ -923,7 +938,12 @@ class Engine:
         """add_unrated's one look-up: gdbrowser's facts about an unrated level, or
         Refuse (unrated_facts_from). When gdbrowser doesn't answer, RobTop's own
         servers (or their answer that came with the edit), then GDHistory, in
-        gdbrowser's shape (gd_servers). The tests stub this."""
+        gdbrowser's shape (gd_servers). The tests stub this. A level typed by hand
+        (MANUAL) skips gdbrowser, which says -1 for it, and reads the edit's answer."""
+        if lid in MANUAL:
+            gb = gd_servers(lid)
+            code, body = (200, json.dumps(gb)) if isinstance(gb, dict) else (200, "-1") if gb == -1 else (0, "")
+            return unrated_facts_from(lid, code, body)
         code, body = curl(f"https://gdbrowser.com/api/level/{lid}")
         if body.strip() != "-1" and not (code == 200 and body.lstrip().startswith("{")):
             gb = gd_servers(lid)
@@ -2315,6 +2335,7 @@ def main():
         sys.exit(1)
     dry = "--dry-run" in opts or p["dryRun"]
     print(f"Edit {p['requestId']} by {p['editor']}: {len(p['ops'])} op(s){' (dry run)' if dry else ''}")
+    MANUAL.update(p["manual"])
     with use_answers(p["gd"]):  # RobTop's answers from the Function, for a dry run and a real one alike
         apply_payload(p, dry, opts)
 
