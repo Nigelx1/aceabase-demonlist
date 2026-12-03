@@ -29,18 +29,43 @@ const strip = (s) => s.replace(EDGES, "");
 // User-Agent at all, as in the tools (the servers turn curl's default one away).
 // Never throws.
 export async function ask(id, timeout = 8000) {
-  try {
-    const r = await fetch(SEARCH, {
-      method: "POST",
-      headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body: `str=${id}&type=0&secret=${SECRET}`,
-      signal: AbortSignal.timeout(timeout),
-    });
-    return r.ok ? await r.text() : null;
-  } catch {
-    return null;
+  const post = async (url, body) => {
+    try {
+      const r = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: `${body}&secret=${SECRET}`,
+        signal: AbortSignal.timeout(timeout),
+      });
+      return r.ok ? await r.text() : null;
+    } catch {
+      return null;
+    }
+  };
+  const found = await post(SEARCH, `str=${id}&type=0`);
+  // The search never returns unlisted levels; the game opens them by id with
+  // downloadGJLevel22. Rebuild its record as a search answer (without the
+  // level data, key 4) so parse(), forEdit() and gdlevel.py read it unchanged.
+  if (found === null || strip(found) !== "-1") return found;
+  const dl = await post(DOWNLOAD, `levelID=${id}`);
+  if (dl === null || strip(dl) === "-1") return found;
+  const rec = pairs(strip(dl).split("#")[0], ":");
+  if (rec.get("1") !== String(id)) return found;
+  rec.delete("4");
+  rec.delete("27");
+  const record = [...rec].map(([k, v]) => `${k}:${v}`).join(":");
+  const pid = rec.get("6") || "0";
+  let name = "", account = "0";
+  const user = await post(USERS, `str=${pid}`);
+  if (user && strip(user) !== "-1") {
+    const u = pairs(strip(user).split("#")[0].split("|")[0], ":");
+    if (u.get("2") === pid) { name = u.get("1") || ""; account = u.get("16") || "0"; }
   }
+  return `${record}#${pid}:${name}:${account}#~#1:0:10#0`;
 }
+
+const DOWNLOAD = "https://www.boomlings.com/database/downloadGJLevel22.php";
+const USERS = "https://www.boomlings.com/database/getGJUsers20.php";
 
 // "k:v:k:v..." the way Python's dict(zip(parts[0::2], parts[1::2])) reads it
 function pairs(record, sep) {
