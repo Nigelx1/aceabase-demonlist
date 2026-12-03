@@ -64,13 +64,14 @@ export async function ask(id, timeout = 8000) {
   return `${record}#${pid}:${name}:${account}#~#1:0:10#0`;
 }
 
-// A search-shaped answer built from a hand-typed entry ({name, creator,
-// difficulty}, checked by contract.js validateManual) for a level the servers
-// won't show: a rated demon (stars 10) of normal length, so parse(), forEdit()
-// and gdlevel.py read it like any other answer.
-const DEMON_CODE = { "Easy Demon": 3, "Medium Demon": 4, "Hard Demon": 0, "Insane Demon": 5, "Extreme Demon": 6 };
+// A search-shaped answer built from a hand-typed entry ({name, creator}, checked
+// by contract.js validateManual) for a level the servers won't show. Hidden or
+// blacklisted levels can't be rated, so it's UNRATED (0 stars, no difficulty
+// face): the mod page's "It's unrated" box and its GDDL estimate set the tier,
+// as for any unrated level. A classic (not platformer) level, so parse(),
+// forEdit() and gdlevel.py read it like any other answer.
 export function manualAnswer(id, m) {
-  return `1:${id}:2:${m.name}:6:0:9:50:12:1:13:22:15:3:17:1:18:10:25:0:35:0:43:${DEMON_CODE[m.difficulty]}:45:0#0:${m.creator}:0#~#1:0:10#0`;
+  return `1:${id}:2:${m.name}:6:0:9:0:12:1:13:22:15:3:17:0:18:0:25:0:35:0:43:0:45:0#0:${m.creator}:0#~#1:0:10#0`;
 }
 
 const DOWNLOAD = "https://www.boomlings.com/database/downloadGJLevel22.php";

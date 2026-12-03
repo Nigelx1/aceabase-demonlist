@@ -523,11 +523,12 @@
   }
 
   // Hand-typed entries for levels the game's servers won't show (hidden or
-  // blacklisted levels still open in the game by id): {id: {name, creator,
-  // difficulty}}. Sent with an edit as "manual"; the server uses one only when
-  // the servers say that level doesn't exist (functions/api/edit.js).
+  // blacklisted levels still open in the game by id): {id: {name, creator}}.
+  // Sent with an edit as "manual"; the server uses one only when the servers say
+  // that level doesn't exist or don't answer (functions/api/edit.js). Such a
+  // level can't be rated, so it goes in unrated: tick "It's unrated" and give
+  // its GDDL estimate, as for any unrated level.
   var MANUAL = {};
-  var MANUAL_DIFFS = ["Easy Demon", "Medium Demon", "Hard Demon", "Insane Demon", "Extreme Demon"];
 
   function withManual(ops) {
     var body = { ops: ops }, m = {};
@@ -539,21 +540,19 @@
   function manualForm(box, id) {
     var name = el("input", { type: "text", placeholder: "Level name", maxLength: 40 });
     var creator = el("input", { type: "text", placeholder: "Creator", maxLength: 40 });
-    var diff = el("select", null);
-    MANUAL_DIFFS.forEach(function (d) { diff.appendChild(el("option", { value: d }, d)); });
     var prev = MANUAL[id];
-    if (prev) { name.value = prev.name; creator.value = prev.creator; diff.value = prev.difficulty; }
+    if (prev) { name.value = prev.name; creator.value = prev.creator; }
     var note = el("span", null, prev ? " Saved." : "");
     var use = el("button", { type: "button" }, "Use these");
     use.onclick = function () {
       var n = name.value.trim(), c = creator.value.trim();
       if (!n || !c || /[:|#~]/.test(n + c)) { note.textContent = " Name and creator are needed (no : | # ~)."; return; }
-      MANUAL[id] = { name: n, creator: c, difficulty: diff.value };
-      note.textContent = " Saved - now Save the edit as usual.";
+      MANUAL[id] = { name: n, creator: c };
+      note.textContent = " Saved. It goes in unrated: tick \"It's unrated\", give its estimate, then Save as usual.";
     };
     box.appendChild(el("br"));
     box.appendChild(el("span", null, "Hidden in the game's search (it still opens by ID)? Enter it by hand: "));
-    [name, creator, diff, use, note].forEach(function (n) { box.appendChild(n); });
+    [name, creator, use, note].forEach(function (n) { box.appendChild(n); });
   }
 
   // Save on a level nobody pressed Check for (Rated+ needs to know whether it's
