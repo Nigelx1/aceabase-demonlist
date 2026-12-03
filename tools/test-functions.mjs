@@ -1385,14 +1385,20 @@ if (!existsSync(path.join(ROOT, "static", "js", "views.js"))) {
   W.UNRATED = fixture;
 
   // scoring: the holder's Rated+ score is the sum of the view's recordScore over
-  // their records, in recordLevels order
+  // their records, in recordLevels order, plus what their In Progress runs add on
+  // top (DL.inProgressScores: a Grind run or a record under 100% past
+  // SITE.grindInProgress earns a share of the level's points). The extras were
+  // missing here until a holder first had one (ace's Grind on Astral Divinity,
+  // 2026-12-02); the site adds them in its own order, so compare to 1e-9.
   let sum = 0;
   cv.recordLevels.forEach((lv) => (lv.records || []).forEach((r) => {
     if (r.player === holder) sum += cv.recordScore(lv, r.progress);
   }));
+  const extras = DL.inProgressScores(cv).filter((e) => e.player === holder);
+  extras.forEach((e) => { sum += e.extra; });
   const hp = cv.players.find((p) => p.name === holder);
-  check("views: Rated+ scores count the unrated clears", hp && hp.score === sum && fixture.every((u) => cv.recordLevels.includes(u)),
-    JSON.stringify({ score: hp && hp.score, sum }));
+  check("views: Rated+ scores count the unrated clears", hp && Math.abs(hp.score - sum) < 1e-9 && fixture.every((u) => cv.recordLevels.includes(u)),
+    JSON.stringify({ score: hp && hp.score, sum, extras: extras.map((e) => [e.id, e.extra]) }));
 
   // the manual-placement window: views.js and apply-edit.py agree
   const cands = [];
