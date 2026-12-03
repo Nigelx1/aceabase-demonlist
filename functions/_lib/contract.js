@@ -271,9 +271,35 @@ export function validateOps(ops) {
 // The body of POST /api/edit: {"ops": [...]} and nothing else.
 export function validateEditBody(body) {
   if (!isObject(body)) throw new Refuse("the request isn't a JSON object");
-  const extra = Object.keys(body).filter((k) => k !== "ops");
+  const extra = Object.keys(body).filter((k) => k !== "ops" && k !== "manual");
   if (extra.length) throw new Refuse(`unknown field(s): ${extra.map(show).sort().join(", ")}`);
   return validateOps(body.ops);
+}
+
+// The optional "manual" part of an edit body: {"<level id>": {name, creator,
+// difficulty}} typed by hand for a level the game's servers won't show (hidden
+// or blacklisted). Used only when those servers say the level doesn't exist.
+export const MANUAL_DIFFICULTIES = ["Easy Demon", "Medium Demon", "Hard Demon", "Insane Demon", "Extreme Demon"];
+export function validateManual(manual) {
+  if (manual === undefined) return {};
+  if (!isObject(manual)) throw new Refuse("manual isn't a JSON object");
+  const out = {};
+  const keys = Object.keys(manual);
+  if (keys.length > 10) throw new Refuse("manual: at most 10 levels");
+  for (const k of keys) {
+    const id = checkLevel(k);
+    const m = manual[k];
+    if (!isObject(m)) throw new Refuse(`manual ${id}: not an object`);
+    const text = (v, what) => {
+      if (typeof v !== "string") throw new Refuse(`manual ${id}: ${what} missing`);
+      const s = v.normalize("NFC").trim();
+      if (!s || s.length > 40 || /[:|#~\n\r]/.test(s)) throw new Refuse(`manual ${id}: ${what} must be 1-40 characters without : | # ~`);
+      return s;
+    };
+    if (!MANUAL_DIFFICULTIES.includes(m.difficulty)) throw new Refuse(`manual ${id}: difficulty must be one of ${MANUAL_DIFFICULTIES.join(", ")}`);
+    out[id] = { name: text(m.name, "name"), creator: text(m.creator, "creator"), difficulty: m.difficulty };
+  }
+  return out;
 }
 
 // What only head mods may do (Nigel, 2026-10-07): anything that changes who's on

@@ -28,7 +28,7 @@
 
 import { json, jsonError, missingEnv, notSetUp, randomHex, sameOrigin } from "../_lib/http.js";
 import { currentEditor } from "../_lib/session.js";
-import { checkRole, Refuse, validateEditBody } from "../_lib/contract.js";
+import { checkRole, Refuse, validateEditBody, validateManual } from "../_lib/contract.js";
 import { dispatchEdit, GitHubError } from "../_lib/github.js";
 import * as robtop from "../_lib/robtop.js";
 
@@ -43,9 +43,14 @@ const LOOKS_UP = new Set(["add_unrated", "add_record", "set_grind"]);
 
 // RobTop's answers for the levels the ops look up, {level id: answer}, or null
 // when there are none to send. One request per level, all at once.
-async function robtopAnswers(ops) {
+async function robtopAnswers(ops, manual = {}) {
   const ids = [...new Set(ops.filter((o) => LOOKS_UP.has(o.op)).map((o) => o.level))];
-  const got = await Promise.all(ids.map(async (id) => [id, robtop.forEdit(id, await robtop.ask(id))]));
+  const got = await Promise.all(ids.map(async (id) => {
+    const answer = robtop.forEdit(id, await robtop.ask(id));
+    // a hand-typed entry only for a level the servers say doesn't exist
+    if (manual[id] && answer !== null && answer.trim() === "-1") return [id, robtop.manualAnswer(id, manual[id])];
+    return [id, answer];
+  }));
   const out = Object.fromEntries(got.filter(([, answer]) => answer !== null));
   return Object.keys(out).length ? out : null;
 }
@@ -67,9 +72,10 @@ export async function onRequestPost({ request, env }) {
   } catch {
     return jsonError(400, "the request isn't valid JSON");
   }
-  let ops;
+  let ops, manual;
   try {
     ops = validateEditBody(body);
+    manual = validateManual(body.manual);
   } catch (e) {
     if (e instanceof Refuse) return jsonError(400, e.message);
     throw e;
@@ -86,7 +92,7 @@ export async function onRequestPost({ request, env }) {
   const requestId = randomHex(8);
   const payload = { requestId, editor: editor.name, role: editor.role, ops };
   if (editor.owner) payload.owner = true; // the mod team edits (OWNER_ONLY); apply-edit.py checks it again
-  const gd = await robtopAnswers(ops); // for the runner, which RobTop's servers turn away
+  const gd = await robtopAnswers(ops, manual); // for the runner, which RobTop's servers turn away
   if (gd) payload.gd = gd;
   try {
     await dispatchEdit(env, payload);
