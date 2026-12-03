@@ -2336,6 +2336,8 @@ def main():
     dry = "--dry-run" in opts or p["dryRun"]
     print(f"Edit {p['requestId']} by {p['editor']}: {len(p['ops'])} op(s){' (dry run)' if dry else ''}")
     MANUAL.update(p["manual"])
+    if MANUAL:  # the tools started from here (add-records.py, build-goal-levels.py) inherit it
+        os.environ[tool(REPO, "gdlevel").MANUAL] = ",".join(str(x) for x in sorted(MANUAL))
     with use_answers(p["gd"]):  # RobTop's answers from the Function, for a dry run and a real one alike
         apply_payload(p, dry, opts)
 

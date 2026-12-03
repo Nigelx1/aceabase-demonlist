@@ -109,13 +109,17 @@ def thumb(vid):
     return f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
 
 
-def gd_servers(lid):
-    """gdbrowser's level JSON for lid straight from RobTop's servers, for when
-    gdbrowser doesn't answer (tools/gdlevel.py): a dict, -1 (no such level) or None."""
+def gdlevel():
     spec = importlib.util.spec_from_file_location("gdlevel", os.path.join(SITE, "tools", "gdlevel.py"))
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    return mod.level(lid)
+    return mod
+
+
+def gd_servers(lid):
+    """gdbrowser's level JSON for lid straight from RobTop's servers, for when
+    gdbrowser doesn't answer (tools/gdlevel.py): a dict, -1 (no such level) or None."""
+    return gdlevel().level(lid)
 
 
 def load_swaps():
@@ -129,7 +133,8 @@ def load_swaps():
 def fetch_level(lid, allowed):
     gl = curl_json(f"https://gdladder.com/api/levels/{lid}")
     gl = gl if isinstance(gl, dict) and gl.get("ID") else {}
-    gb = curl_json(f"https://gdbrowser.com/api/level/{lid}")
+    # a level typed by hand on the mod page: gdbrowser says -1, the edit's answer stands in
+    gb = gd_servers(lid) if gdlevel().is_manual(lid) else curl_json(f"https://gdbrowser.com/api/level/{lid}")
     if not isinstance(gb, dict) and gb != -1:  # gdbrowser didn't answer: RobTop's servers
         gb = gd_servers(lid)
     gb = gb if isinstance(gb, dict) else {}

@@ -31,9 +31,21 @@ SEARCH = "https://www.boomlings.com/database/getGJLevels21.php"
 HISTORY = "https://history.geometrydash.eu/api/v1/level/{}/"
 SECRET = "Wmfd2893gb7"  # the game's public request secret: every GD client sends it
 ANSWERS = "GDLEVEL_ANSWERS"  # names a JSON file of RobTop's answers that came with the edit
+MANUAL = "GDLEVEL_MANUAL"  # comma-separated ids typed by hand on the mod page (apply-edit.py sets it)
 DIFFICULTY = {"0": "Unrated", "10": "Easy", "20": "Normal", "30": "Hard", "40": "Harder", "50": "Insane"}
 DEMONS = {"3": "Easy", "4": "Medium", "5": "Insane", "6": "Extreme"}  # anything else: Hard
 LENGTHS = ["Tiny", "Short", "Medium", "Long", "XL", "Plat."]
+
+
+def is_manual(lid):
+    """Whether level lid was typed by hand on the mod page (hidden or blacklisted: every
+    outside look-up, gdbrowser too, says "no such level"). Then the tools skip gdbrowser
+    and use level(lid), which reads the hand-typed answer that came with the edit."""
+    ids = os.environ.get(MANUAL, "")
+    try:
+        return int(lid) in {int(x) for x in ids.split(",") if x.strip()}
+    except ValueError:
+        return False
 
 
 def attached(lid):

@@ -37,13 +37,25 @@ def curl_json(url):
         return None
 
 
-def gd_servers(lid):
-    """gdbrowser's level JSON for lid straight from RobTop's servers, for when
-    gdbrowser doesn't answer (tools/gdlevel.py): a dict, -1 (no such level) or None."""
+def gdlevel():
     spec = importlib.util.spec_from_file_location("gdlevel", os.path.join(HERE, "gdlevel.py"))
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
-    return mod.level(lid)
+    return mod
+
+
+def gd_servers(lid):
+    """gdbrowser's level JSON for lid straight from RobTop's servers, for when
+    gdbrowser doesn't answer (tools/gdlevel.py): a dict, -1 (no such level) or None."""
+    return gdlevel().level(lid)
+
+
+def gdbrowser_or_manual(lid):
+    """gdbrowser's answer for lid, except for a level typed by hand on the mod page
+    (gdlevel.is_manual): gdbrowser says -1 for those, so the edit's answer stands in."""
+    if gdlevel().is_manual(lid):
+        return gd_servers(lid)
+    return curl_json(f"https://gdbrowser.com/api/level/{lid}")
 
 
 def fetch_thumb(video_id):
@@ -177,7 +189,7 @@ for lid in level_ids:
         print(f"  {lid}  (on the Demonlist - its data comes from demons.js)")
 
     gl = curl_json(f"https://gdladder.com/api/levels/{lid}") or {}
-    gb = curl_json(f"https://gdbrowser.com/api/level/{lid}")
+    gb = gdbrowser_or_manual(lid)
     if not isinstance(gb, dict) and gb not in (-1, "-1"):  # gdbrowser didn't answer: RobTop's servers
         gb = gd_servers(lid)
         print("    " + (f"got it from {gb.get('_from')} instead" if isinstance(gb, dict)
