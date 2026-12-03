@@ -27,6 +27,29 @@
 
 window.UNRATED = [
   {
+    "id": 153397087,
+    "name": "Neptune My Favourite",
+    "difficulty": "Extreme",
+    "rating": 23,
+    "publisher": "Nigelx1",
+    "creators": [
+      "Nigelx1"
+    ],
+    "verifier": null,
+    "videoUrl": null,
+    "thumbnailUrl": null,
+    "levelId": 153397087,
+    "description": null,
+    "requirementPercent": 100,
+    "records": [],
+    "gd": {
+      "length": "Long",
+      "gameVersion": "2.2",
+      "inGameDifficulty": "Unrated"
+    },
+    "added": "2026-12-03"
+  },
+  {
     "id": 115157857,
     "name": "ChillHome",
     "difficulty": "Extreme",

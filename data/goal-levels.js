@@ -689,5 +689,20 @@ window.GOAL_LEVELS = {
       "source": "Geometry Dash Wiki",
       "url": "https://geometrydash.wiki.gg/wiki/Solar_Flare"
     }
+  },
+  "153397087": {
+    "name": "Neptune My Favourite",
+    "publisher": "Nigelx1",
+    "difficulty": "Unrated",
+    "rating": null,
+    "levelId": 153397087,
+    "description": null,
+    "requirementPercent": 100,
+    "gd": {
+      "length": "Long",
+      "gameVersion": "2.2",
+      "inGameDifficulty": "Unrated",
+      "stars": 0
+    }
   }
 };

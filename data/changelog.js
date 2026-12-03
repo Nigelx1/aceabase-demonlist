@@ -31,6 +31,15 @@
 
 window.CHANGELOG = [
   {
+    "date": "2026-12-03",
+    "items": [
+      {
+        "kind": "note",
+        "text": "Rated+: Neptune My Favourite is on as an unrated Extreme, GDDL estimate 23.00."
+      }
+    ]
+  },
+  {
     "date": "2026-11-21",
     "items": [
       {
