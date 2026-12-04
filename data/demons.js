@@ -140,14 +140,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 239
+    "aredlPosition": 240
   },
   {
     "id": 42584142,
     "position": 4,
     "name": "Bloodlust",
     "difficulty": "Extreme",
-    "rating": 31.97,
+    "rating": 31.99,
     "publisher": "Knobbelboy",
     "creators": [
       "Knobbelboy"
@@ -180,7 +180,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 264
+    "aredlPosition": 265
   },
   {
     "id": 79997992,
@@ -219,7 +219,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 267
+    "aredlPosition": 268
   },
   {
     "id": 68668045,
@@ -258,7 +258,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 283
+    "aredlPosition": 284
   },
   {
     "id": 68908396,
@@ -297,14 +297,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 317
+    "aredlPosition": 318
   },
   {
     "id": 68688849,
     "position": 8,
     "name": "Sonic Wave Rebirth",
     "difficulty": "Extreme",
-    "rating": 29.85,
+    "rating": 29.86,
     "publisher": "Serponge",
     "creators": [
       "Serponge"
@@ -336,7 +336,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 396
+    "aredlPosition": 398
   },
   {
     "id": 26681070,
@@ -375,7 +375,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 397
+    "aredlPosition": 399
   },
   {
     "id": 28220417,
@@ -414,7 +414,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 404
+    "aredlPosition": 406
   },
   {
     "id": 27122654,
@@ -453,7 +453,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 546
+    "aredlPosition": 548
   },
   {
     "id": 72082021,
@@ -492,7 +492,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 573
+    "aredlPosition": 575
   },
   {
     "id": 38235367,
@@ -525,7 +525,7 @@ window.DEMONS = [
       "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon"
     },
-    "aredlPosition": 581
+    "aredlPosition": 584
   },
   {
     "id": 27580467,
@@ -564,7 +564,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 645
+    "aredlPosition": 647
   },
   {
     "id": 33387622,
@@ -603,7 +603,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 675
+    "aredlPosition": 677
   },
   {
     "id": 26133601,
@@ -641,7 +641,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 722
+    "aredlPosition": 724
   },
   {
     "id": 35448603,
@@ -680,7 +680,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 779
+    "aredlPosition": 781
   },
   {
     "id": 59933468,
@@ -718,14 +718,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 825
+    "aredlPosition": 827
   },
   {
     "id": 10565740,
     "position": 19,
     "name": "Bloodbath",
     "difficulty": "Extreme",
-    "rating": 23.98,
+    "rating": 23.97,
     "publisher": "Riot",
     "creators": [
       "Riot"
@@ -797,7 +797,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 876
+    "aredlPosition": 878
   },
   {
     "id": 48175126,
@@ -836,7 +836,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 881
+    "aredlPosition": 883
   },
   {
     "id": 89976481,
@@ -874,7 +874,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1162
+    "aredlPosition": 1164
   },
   {
     "id": 24301797,
@@ -912,7 +912,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1250
+    "aredlPosition": 1253
   },
   {
     "id": 30219145,
@@ -951,7 +951,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1423
+    "aredlPosition": 1427
   },
   {
     "id": 71728635,
@@ -989,7 +989,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1470
+    "aredlPosition": 1474
   },
   {
     "id": 69010770,
@@ -1028,7 +1028,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1489
+    "aredlPosition": 1493
   },
   {
     "id": 81257586,
@@ -1067,7 +1067,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1518
+    "aredlPosition": 1522
   },
   {
     "id": 3979721,
@@ -1119,7 +1119,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1543
+    "aredlPosition": 1547
   },
   {
     "id": 119259720,
@@ -1157,7 +1157,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1608
+    "aredlPosition": 1612
   },
   {
     "id": 81148582,
@@ -1203,7 +1203,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1638
+    "aredlPosition": 1642
   },
   {
     "id": 61079355,
@@ -1248,7 +1248,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1640
+    "aredlPosition": 1644
   },
   {
     "id": 114933189,
@@ -1292,7 +1292,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1642
+    "aredlPosition": 1646
   },
   {
     "id": 72211008,
@@ -1324,7 +1324,7 @@ window.DEMONS = [
       "gameVersion": "2.1",
       "inGameDifficulty": "Insane Demon"
     },
-    "aredlPosition": 1606
+    "aredlPosition": 1610
   },
   {
     "id": 80575901,
@@ -1363,7 +1363,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1653
+    "aredlPosition": 1657
   },
   {
     "id": 81043147,
@@ -1733,7 +1733,7 @@ window.DEMONS = [
     "position": 43,
     "name": "alika",
     "difficulty": "Insane",
-    "rating": 17.05,
+    "rating": 17.06,
     "publisher": "2003devin",
     "creators": [
       "2003devin"
@@ -1926,7 +1926,7 @@ window.DEMONS = [
     "position": 48,
     "name": "Supersonic",
     "difficulty": "Insane",
-    "rating": 16.87,
+    "rating": 16.88,
     "publisher": "ZenthicAlpha",
     "creators": [
       "ZenthicAlpha"
@@ -1972,7 +1972,7 @@ window.DEMONS = [
     "position": 49,
     "name": "Denouement",
     "difficulty": "Insane",
-    "rating": 16.61,
+    "rating": 16.6,
     "publisher": "Synactive GD",
     "creators": [
       "Synactive GD"
@@ -2060,7 +2060,7 @@ window.DEMONS = [
     "position": 51,
     "name": "Death Note",
     "difficulty": "Insane",
-    "rating": 15.91,
+    "rating": 15.92,
     "publisher": "Ruf",
     "creators": [
       "Ruf"
@@ -2240,7 +2240,7 @@ window.DEMONS = [
     "position": 55,
     "name": "Inane Demon",
     "difficulty": "Insane",
-    "rating": 15.3,
+    "rating": 15.29,
     "publisher": "KiwiPenguin",
     "creators": [
       "KiwiPenguin"
