@@ -35,7 +35,6 @@ window.GOALS = [
   { player: "ace", levelId: 58811846, best: 84, segments: [[74, 100]] }, // Astral Divinity
   { player: "Dihmaster500", levelId: 27690100, best: 76, segments: [[23, 84], [41, 100]] }, // Slaughterhouse
   { player: "Dihmaster500", levelId: 86407629, best: 25 }, // Tidal Wave
-  { player: "Dihmaster500", levelId: 120012581, best: 8, note: "83-100" }, // Defeated Circles
   { player: "Dihmaster500", levelId: 76962930, best: 39, segments: [[80, 100]] }, // Sakupen Circles
   { player: "Dihmaster500", levelId: 52374843, best: 29, segments: [[75, 100]] }, // Zodiac
   { player: "Dihmaster500", levelId: 68848817, best: 20, segments: [[61, 100]] }, // moment

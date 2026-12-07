@@ -242,7 +242,7 @@ window.GOAL_LEVELS = {
     "name": "Quantum Processing",
     "publisher": "Riot",
     "difficulty": "Extreme",
-    "rating": 27.05,
+    "rating": 27.04,
     "aredlPosition": 585,
     "levelId": 38235367,
     "description": "Blast Processing turned into a hellish nightmare. Gameplay done by Hinds and myself. Deco by Hinds and Sil3nce. Verified by Rampage.",
@@ -633,35 +633,6 @@ window.GOAL_LEVELS = {
       "text": "Chill in name only. ChillHome keeps changing its look - magenta hexagons, lightning-split clouds, red halls of sawblades, neon checkerboards, retro sunsets over neon grids, a night city - before a gold finish under a crescent moon, all to tangermusic's spamton drip. Horizon (unknownspaceGD) hosted the collab and gave the verification to Nigel, who hacked it and got caught. Horizon dropped the level and handed it to him, and about a year later Nigel paid HowlingBolt to balance it and verify it for real. It went up on G3Gelo, Nigel's alt - and everyone's cool now. The upload just wasn't chill.",
       "source": "Nigel's showcase",
       "url": "https://www.youtube.com/watch?v=7j1JSTXHbrY"
-    }
-  },
-  "120012581": {
-    "name": "Defeated Circles",
-    "publisher": "GXQ",
-    "difficulty": "Extreme",
-    "rating": 38,
-    "aredlPosition": 24,
-    "levelId": 120012581,
-    "description": "Defeated. (Verified by Zoink)",
-    "requirementPercent": 100,
-    "videoUrl": "https://www.youtube.com/watch?v=ZenSY8BjOyE",
-    "gd": {
-      "length": "Long",
-      "objects": 65535,
-      "gameVersion": "2.2",
-      "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
-      "song": {
-        "id": "1234816",
-        "name": "It Passed You By",
-        "artist": "SlendStone"
-      }
-    },
-    "thumbnailUrl": "https://i.ytimg.com/vi/ZenSY8BjOyE/maxresdefault.jpg",
-    "writeup": {
-      "text": "An impossible level, defeated. Galaxium and company spent about two years reworking muriday's old impossible level of the same name, itself based on the 'You So Defeated' challenges, into a steel-gray and lavender Nine Circles megacollab, published by GXQ. It's front-loaded - a memory cube, slope timings in the ship, frame-perfect double-spike jumps - but barely lets up, with a very fast dual wave and a mini-wave spam near the end. Zoink verified it in May 2025 after about 9,000 attempts and guessed it was around top 50; that October the Demonlist placed it at #17, passing Sakupen Circles as the hardest rated Nine Circles level until Subsuming Vortex arrived in December.",
-      "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/Defeated_Circles"
     }
   },
   "151420421": {
