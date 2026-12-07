@@ -308,43 +308,6 @@ window.GOAL_LEVELS = {
       "url": "https://geometrydash.wiki.gg/wiki/Bloodlust"
     }
   },
-  "52374843": {
-    "name": "Zodiac",
-    "publisher": "BIANOX",
-    "difficulty": "Extreme",
-    "rating": 33.98,
-    "aredlPosition": 172,
-    "levelId": 52374843,
-    "description": "Extreme Demon Megacollab made by 20 amazing creators! Hosted by Bianox. Verified by me in 61375 attempts.",
-    "requirementPercent": 100,
-    "videoUrl": "https://www.youtube.com/watch?v=YrabjmG-xFc",
-    "gd": {
-      "length": "XL",
-      "objects": 65535,
-      "gameVersion": "2.2",
-      "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
-      "song": {
-        "id": "739991",
-        "name": "Creo - Sphere",
-        "artist": "CreoMusic"
-      }
-    },
-    "thumbnailUrl": "https://i.ytimg.com/vi/YrabjmG-xFc/maxresdefault.jpg",
-    "palette": {
-      "accent": "#04a93b",
-      "deep": "#0f3e1e",
-      "wash": "#f2fbf5",
-      "mist": "#e2f3e8",
-      "onAccent": "#ffffff",
-      "ink": "#1f472c"
-    },
-    "writeup": {
-      "text": "Twenty creators, three minutes and a speedhack. Set to Creo's Sphere, Bianox's megacollab switches neon colors every few seconds. Players praised the look but called the gameplay unbalanced, especially the chokepoint-heavy second half with its frame-perfect orb at 79%. It took #1 from Bloodlust in March 2019 on xander's January verification, but that June he confessed to speedhacking it - even the 61,375 attempts still claimed in its in-game description were padded. The verifier title went to Technical, who had beaten it for real on stream that April. It reigned at #1 for 11 months, until Tartarus took over, and was finally pushed to the Legacy List in July 2026.",
-      "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/Zodiac"
-    }
-  },
   "58811846": {
     "name": "Astral Divinity",
     "publisher": "Knobbelboy",
