@@ -383,6 +383,27 @@ window.GOAL_LEVELS = {
       "url": "https://geometrydash.wiki.gg/wiki/Congregation"
     }
   },
+  "76767195": {
+    "name": "FINAL FANTASY",
+    "publisher": "telepracity",
+    "difficulty": "Insane",
+    "rating": null,
+    "levelId": 76767195,
+    "description": "i give up",
+    "requirementPercent": 100,
+    "gd": {
+      "length": "Short",
+      "objects": 10900,
+      "gameVersion": "2.1",
+      "inGameDifficulty": "Insane",
+      "stars": 0,
+      "song": {
+        "id": "818027",
+        "name": "Her Name Is ???Lady",
+        "artist": "treepalm"
+      }
+    }
+  },
   "81148582": {
     "name": "Sweater Weather",
     "publisher": "VelYT",

@@ -31,6 +31,15 @@
 
 window.CHANGELOG = [
   {
+    "date": "2026-12-07",
+    "items": [
+      {
+        "kind": "note",
+        "text": "Rated+: FINAL FANTASY is on as an unrated Extreme, GDDL estimate 37.00."
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "items": [
       {

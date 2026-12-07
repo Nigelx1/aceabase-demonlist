@@ -27,6 +27,36 @@
 
 window.UNRATED = [
   {
+    "id": 76767195,
+    "name": "FINAL FANTASY",
+    "difficulty": "Extreme",
+    "rating": 37,
+    "publisher": "telepracity",
+    "creators": [
+      "telepracity"
+    ],
+    "verifier": null,
+    "videoUrl": null,
+    "thumbnailUrl": null,
+    "levelId": 76767195,
+    "description": "i give up",
+    "requirementPercent": 100,
+    "records": [],
+    "gd": {
+      "length": "Short",
+      "objects": 10900,
+      "gameVersion": "2.1",
+      "inGameDifficulty": "Insane",
+      "song": {
+        "id": "818027",
+        "name": "Her Name Is ???Lady",
+        "artist": "treepalm"
+      },
+      "songOfficial": false
+    },
+    "added": "2026-12-07"
+  },
+  {
     "id": 153397087,
     "name": "Neptune My Favourite",
     "difficulty": "Extreme",
