@@ -383,43 +383,6 @@ window.GOAL_LEVELS = {
       "url": "https://geometrydash.wiki.gg/wiki/Congregation"
     }
   },
-  "76962930": {
-    "name": "Sakupen Circles",
-    "publisher": "Diamond",
-    "difficulty": "Extreme",
-    "rating": 37.5,
-    "aredlPosition": 47,
-    "levelId": 76962930,
-    "description": "cap",
-    "requirementPercent": 100,
-    "videoUrl": "https://www.youtube.com/watch?v=NnT489Mh_q8",
-    "gd": {
-      "length": "Medium",
-      "objects": 65535,
-      "gameVersion": "2.2",
-      "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
-      "song": {
-        "id": "360804",
-        "name": "Iron God: Sakupen Hell Yes RMX",
-        "artist": "mr-jazzman"
-      }
-    },
-    "thumbnailUrl": "https://i.ytimg.com/vi/NnT489Mh_q8/maxresdefault.jpg",
-    "palette": {
-      "accent": "#f91f1f",
-      "deep": "#3e0f0f",
-      "wash": "#fbf2f2",
-      "mist": "#f3e2e2",
-      "onAccent": "#ffffff",
-      "ink": "#471f1f"
-    },
-    "writeup": {
-      "text": "Sakupen Hell's song, Nine Circles' waves. DrCuber and GhostVandalf's megacollab remakes Nick24's 1.9 impossible level of the same name, nerfing its infamous triple-speed mini-wave spam, and burns red and orange for under a minute: orb timings, a 'Ready?' warning, then a drop of brutally tight waves that takes the most flak for its balancing. Cursed handed the verification to Diamond, who finished it in December 2021 after 220,000+ attempts and dedicated the run to him; Cursed beat it about a week later as its first victor. It debuted at #1 - the second Nine Circles level to get there, after Sonic Wave - and held it for about ten weeks.",
-      "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/Sakupen_Circles_(Diamond)"
-    }
-  },
   "81148582": {
     "name": "Sweater Weather",
     "publisher": "VelYT",
