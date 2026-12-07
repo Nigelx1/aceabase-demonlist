@@ -383,43 +383,6 @@ window.GOAL_LEVELS = {
       "url": "https://geometrydash.wiki.gg/wiki/Congregation"
     }
   },
-  "68848817": {
-    "name": "moment",
-    "publisher": "lexycat",
-    "difficulty": "Extreme",
-    "rating": 24.03,
-    "aredlPosition": 872,
-    "levelId": 68848817,
-    "description": "gravity is better wallahi",
-    "requirementPercent": 100,
-    "videoUrl": "https://www.youtube.com/watch?v=9hXnDPoLHyE",
-    "gd": {
-      "length": "Long",
-      "objects": 31554,
-      "gameVersion": "2.1",
-      "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
-      "song": {
-        "id": "526067",
-        "name": "Momentum",
-        "artist": "Geoplex"
-      }
-    },
-    "thumbnailUrl": "https://i.ytimg.com/vi/9hXnDPoLHyE/sddefault.jpg",
-    "palette": {
-      "accent": "#ce4bce",
-      "deep": "#3c103c",
-      "wash": "#fbf2fb",
-      "mist": "#f3e2f3",
-      "onAccent": "#ffffff",
-      "ink": "#471f47"
-    },
-    "writeup": {
-      "text": "Love at first click. lexycat and icedcave's moment, set to Vierre Cloud's song of the same name (not on Newgrounds), opens on an immediate ship click among pale-blue line art in the dark, flashes the Japanese character for love in pink, then drops into pastel pink and lilac stripes and a black-and-white stretch of bare trees by Stormfly. It's flowy and well liked but very chokeable, especially in the waves. icedcave verified it in May 2021; that December Johnfree, with lexycat's blessing, rebalanced it with 13 other playtesters and beat it again, and AREDL lists his run as the verification. icedcave also verified its official sequel, gravity, in 2022.",
-      "source": "AREDL",
-      "url": "https://aredl.net/list/68848817"
-    }
-  },
   "76962930": {
     "name": "Sakupen Circles",
     "publisher": "Diamond",
