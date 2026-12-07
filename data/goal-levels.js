@@ -563,43 +563,6 @@ window.GOAL_LEVELS = {
       "ink": "#472c1f"
     }
   },
-  "86407629": {
-    "name": "Tidal Wave",
-    "publisher": "OniLinkGD",
-    "difficulty": "Extreme",
-    "rating": null,
-    "aredlPosition": 7,
-    "levelId": 86407629,
-    "description": "Drown them",
-    "requirementPercent": 100,
-    "videoUrl": "https://www.youtube.com/watch?v=W-fg7FTBKuU",
-    "gd": {
-      "length": "XL",
-      "objects": 220114,
-      "gameVersion": "2.2",
-      "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
-      "song": {
-        "id": "1266014",
-        "name": "Tidal Wave(Shiawase VIP rmx)",
-        "artist": "RunoNG"
-      }
-    },
-    "thumbnailUrl": "https://i.ytimg.com/vi/W-fg7FTBKuU/maxresdefault.jpg",
-    "palette": {
-      "accent": "#1f68f9",
-      "deep": "#0f1e3e",
-      "wash": "#f2f5fb",
-      "mist": "#e2e8f3",
-      "onAccent": "#ffffff",
-      "ink": "#1f2c47"
-    },
-    "writeup": {
-      "text": "Top 1 goes to the beach. OniLink swapped the usual hellscape for a blue-and-yellow ocean theme and fast, Nine Circles-style wave sections, with 200 frame-perfects at 60 FPS - more than twice Avernus's old record. Zoink verified it in September 2023 after 49,534 attempts, but RobTop's silence on rating it sparked a #RateTidalWave campaign. Rated over five months later, it went straight to #1 and held the spot for 471 days - a longer unbroken reign than any level before it - until Amethyst took over.",
-      "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/Tidal_Wave"
-    }
-  },
   "115157857": {
     "name": "ChillHome",
     "publisher": "G3Gelo",
