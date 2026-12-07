@@ -35,6 +35,14 @@ window.CHANGELOG = [
     "items": [
       {
         "kind": "note",
+        "text": "Dihmaster500 beat FINAL DESTINATION (unrated - counts in Rated+)."
+      },
+      {
+        "kind": "note",
+        "text": "Rated+: FINAL DESTINATION is on as an unrated Extreme, GDDL estimate 32.30 - placed by hand right below Ragnarok."
+      },
+      {
+        "kind": "note",
         "text": "Rated+: FINAL FANTASY is on as an unrated Extreme, GDDL estimate 37.00."
       }
     ]

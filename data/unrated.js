@@ -57,6 +57,43 @@ window.UNRATED = [
     "added": "2026-12-07"
   },
   {
+    "id": 64175406,
+    "name": "FINAL DESTINATION",
+    "difficulty": "Extreme",
+    "rating": 32.3,
+    "placeBelow": 55624478,
+    "publisher": "IcEDCave",
+    "creators": [
+      "IcEDCave"
+    ],
+    "verifier": "Dihmaster500",
+    "videoUrl": null,
+    "thumbnailUrl": null,
+    "levelId": 64175406,
+    "description": "Limit...",
+    "requirementPercent": 100,
+    "records": [
+      {
+        "player": "Dihmaster500",
+        "progress": 100,
+        "nationality": "US",
+        "subdivision": null
+      }
+    ],
+    "gd": {
+      "length": "Tiny",
+      "gameVersion": "2.1",
+      "inGameDifficulty": "Insane",
+      "song": {
+        "id": "818027",
+        "name": "Her Name Is ???Lady",
+        "artist": "treepalm"
+      },
+      "songOfficial": false
+    },
+    "added": "2026-12-07"
+  },
+  {
     "id": 153397087,
     "name": "Neptune My Favourite",
     "difficulty": "Extreme",
