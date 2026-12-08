@@ -409,7 +409,7 @@ window.GOAL_LEVELS = {
     "publisher": "VelYT",
     "difficulty": "Extreme",
     "rating": 20.4,
-    "aredlPosition": 1647,
+    "aredlPosition": 1648,
     "levelId": 81148582,
     "description": "Verified by tundra77; song is in the description of the youtube video. thank you all!",
     "requirementPercent": 100,

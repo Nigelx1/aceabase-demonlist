@@ -140,7 +140,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 240
+    "aredlPosition": 236
   },
   {
     "id": 42584142,
@@ -187,7 +187,7 @@ window.DEMONS = [
     "position": 5,
     "name": "Shardscapes",
     "difficulty": "Extreme",
-    "rating": 32.75,
+    "rating": 32.76,
     "publisher": "ItzKiba",
     "creators": [
       "ItzKiba"
@@ -499,7 +499,7 @@ window.DEMONS = [
     "position": 13,
     "name": "Quantum Processing",
     "difficulty": "Extreme",
-    "rating": 27.05,
+    "rating": 27.04,
     "publisher": "Riot",
     "creators": [
       "Riot"
@@ -525,7 +525,7 @@ window.DEMONS = [
       "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon"
     },
-    "aredlPosition": 584
+    "aredlPosition": 585
   },
   {
     "id": 27580467,
@@ -564,7 +564,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 647
+    "aredlPosition": 648
   },
   {
     "id": 33387622,
@@ -603,7 +603,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 677
+    "aredlPosition": 678
   },
   {
     "id": 26133601,
@@ -641,7 +641,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 724
+    "aredlPosition": 725
   },
   {
     "id": 35448603,
@@ -680,7 +680,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 781
+    "aredlPosition": 782
   },
   {
     "id": 59933468,
@@ -718,7 +718,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 827
+    "aredlPosition": 828
   },
   {
     "id": 10565740,
@@ -797,7 +797,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 878
+    "aredlPosition": 879
   },
   {
     "id": 48175126,
@@ -836,7 +836,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 883
+    "aredlPosition": 884
   },
   {
     "id": 89976481,
@@ -874,7 +874,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1164
+    "aredlPosition": 1165
   },
   {
     "id": 24301797,
@@ -912,7 +912,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1253
+    "aredlPosition": 1256
   },
   {
     "id": 30219145,
@@ -951,7 +951,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1427
+    "aredlPosition": 1432
   },
   {
     "id": 71728635,
@@ -989,7 +989,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1474
+    "aredlPosition": 1479
   },
   {
     "id": 69010770,
@@ -1028,7 +1028,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1493
+    "aredlPosition": 1498
   },
   {
     "id": 81257586,
@@ -1067,7 +1067,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1522
+    "aredlPosition": 1528
   },
   {
     "id": 3979721,
@@ -1119,7 +1119,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1547
+    "aredlPosition": 1553
   },
   {
     "id": 119259720,
@@ -1157,7 +1157,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1612
+    "aredlPosition": 1618
   },
   {
     "id": 81148582,
@@ -1203,7 +1203,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1642
+    "aredlPosition": 1648
   },
   {
     "id": 61079355,
@@ -1248,7 +1248,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1644
+    "aredlPosition": 1650
   },
   {
     "id": 114933189,
@@ -1292,7 +1292,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1646
+    "aredlPosition": 1652
   },
   {
     "id": 72211008,
@@ -1324,7 +1324,7 @@ window.DEMONS = [
       "gameVersion": "2.1",
       "inGameDifficulty": "Insane Demon"
     },
-    "aredlPosition": 1610
+    "aredlPosition": 1616
   },
   {
     "id": 80575901,
@@ -1363,7 +1363,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1657
+    "aredlPosition": 1664
   },
   {
     "id": 81043147,
@@ -2240,7 +2240,7 @@ window.DEMONS = [
     "position": 55,
     "name": "Inane Demon",
     "difficulty": "Insane",
-    "rating": 15.29,
+    "rating": 15.3,
     "publisher": "KiwiPenguin",
     "creators": [
       "KiwiPenguin"
