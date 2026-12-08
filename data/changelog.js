@@ -31,6 +31,19 @@
 
 window.CHANGELOG = [
   {
+    "date": "2026-12-08",
+    "items": [
+      {
+        "kind": "note",
+        "text": "kamal also cleared BuTiTi II."
+      },
+      {
+        "kind": "note",
+        "text": "New member: kamal, from Canada."
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "items": [
       {

@@ -140,6 +140,7 @@ window.SITE = {
     { name: "Kry", nationality: "GB" },
     { name: "Jesus", nationality: "US" },
     { name: "Jaiden", nationality: "CA" },
+    { name: "kamal", nationality: "CA" },
   ],
 
   // Home page columns.

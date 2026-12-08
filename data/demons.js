@@ -1587,6 +1587,12 @@ window.DEMONS = [
         "progress": 100,
         "nationality": "US",
         "subdivision": null
+      },
+      {
+        "player": "kamal",
+        "progress": 100,
+        "nationality": "CA",
+        "subdivision": null
       }
     ],
     "gd": {
