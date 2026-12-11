@@ -168,7 +168,7 @@ window.GOAL_LEVELS = {
     "name": "Artificial Ascent",
     "publisher": "ViPriN",
     "difficulty": "Extreme",
-    "rating": 28,
+    "rating": 28.0,
     "aredlPosition": 549,
     "levelId": 27122654,
     "description": "Artificial intelligence is about to surpass human possibilities. Who can still keep up? Verified by Combined.",

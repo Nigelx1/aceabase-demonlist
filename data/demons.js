@@ -62,14 +62,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 82
+    "aredlPosition": 83
   },
   {
     "id": 58161496,
     "position": 2,
     "name": "Renevant",
     "difficulty": "Extreme",
-    "rating": 33.81,
+    "rating": 33.79,
     "publisher": "nikroplays",
     "creators": [
       "nikroplays"
@@ -140,7 +140,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 236
+    "aredlPosition": 237
   },
   {
     "id": 42584142,
@@ -180,7 +180,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 265
+    "aredlPosition": 266
   },
   {
     "id": 79997992,
@@ -219,14 +219,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 268
+    "aredlPosition": 269
   },
   {
     "id": 68668045,
     "position": 6,
     "name": "Congregation",
     "difficulty": "Extreme",
-    "rating": 31.56,
+    "rating": 31.58,
     "publisher": "Presta",
     "creators": [
       "Presta"
@@ -258,7 +258,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 284
+    "aredlPosition": 285
   },
   {
     "id": 68908396,
@@ -297,7 +297,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 318
+    "aredlPosition": 319
   },
   {
     "id": 68688849,
@@ -336,7 +336,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 398
+    "aredlPosition": 399
   },
   {
     "id": 26681070,
@@ -375,7 +375,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 399
+    "aredlPosition": 400
   },
   {
     "id": 28220417,
@@ -414,14 +414,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 406
+    "aredlPosition": 407
   },
   {
     "id": 27122654,
     "position": 11,
     "name": "Artificial Ascent",
     "difficulty": "Extreme",
-    "rating": 27.99,
+    "rating": 28,
     "publisher": "ViPriN",
     "creators": [
       "ViPriN"
@@ -453,7 +453,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 548
+    "aredlPosition": 549
   },
   {
     "id": 72082021,
@@ -492,14 +492,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 575
+    "aredlPosition": 576
   },
   {
     "id": 38235367,
     "position": 13,
     "name": "Quantum Processing",
     "difficulty": "Extreme",
-    "rating": 27.04,
+    "rating": 27.03,
     "publisher": "Riot",
     "creators": [
       "Riot"
@@ -525,7 +525,7 @@ window.DEMONS = [
       "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon"
     },
-    "aredlPosition": 585
+    "aredlPosition": 586
   },
   {
     "id": 27580467,
@@ -564,7 +564,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 648
+    "aredlPosition": 649
   },
   {
     "id": 33387622,
@@ -603,7 +603,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 678
+    "aredlPosition": 679
   },
   {
     "id": 26133601,
@@ -641,7 +641,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 725
+    "aredlPosition": 726
   },
   {
     "id": 35448603,
@@ -680,7 +680,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 782
+    "aredlPosition": 783
   },
   {
     "id": 59933468,
@@ -718,14 +718,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 828
+    "aredlPosition": 829
   },
   {
     "id": 10565740,
     "position": 19,
     "name": "Bloodbath",
     "difficulty": "Extreme",
-    "rating": 23.97,
+    "rating": 23.98,
     "publisher": "Riot",
     "creators": [
       "Riot"
@@ -797,7 +797,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 879
+    "aredlPosition": 881
   },
   {
     "id": 48175126,
@@ -836,7 +836,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 884
+    "aredlPosition": 886
   },
   {
     "id": 89976481,
@@ -874,7 +874,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1165
+    "aredlPosition": 1168
   },
   {
     "id": 24301797,
@@ -912,7 +912,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1256
+    "aredlPosition": 1260
   },
   {
     "id": 30219145,
@@ -951,7 +951,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1432
+    "aredlPosition": 1437
   },
   {
     "id": 71728635,
@@ -989,14 +989,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1479
+    "aredlPosition": 1484
   },
   {
     "id": 69010770,
     "position": 25,
     "name": "Dark Odyssey",
     "difficulty": "Extreme",
-    "rating": 21,
+    "rating": 21.01,
     "publisher": "JonathanGD",
     "creators": [
       "JonathanGD"
@@ -1028,7 +1028,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1498
+    "aredlPosition": 1503
   },
   {
     "id": 81257586,
@@ -1067,7 +1067,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1528
+    "aredlPosition": 1534
   },
   {
     "id": 3979721,
@@ -1119,7 +1119,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1553
+    "aredlPosition": 1559
   },
   {
     "id": 119259720,
@@ -1157,7 +1157,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1618
+    "aredlPosition": 1624
   },
   {
     "id": 81148582,
@@ -1203,7 +1203,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1648
+    "aredlPosition": 1655
   },
   {
     "id": 61079355,
@@ -1248,7 +1248,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1650
+    "aredlPosition": 1657
   },
   {
     "id": 114933189,
@@ -1292,7 +1292,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1652
+    "aredlPosition": 1659
   },
   {
     "id": 72211008,
@@ -1324,7 +1324,7 @@ window.DEMONS = [
       "gameVersion": "2.1",
       "inGameDifficulty": "Insane Demon"
     },
-    "aredlPosition": 1616
+    "aredlPosition": 1622
   },
   {
     "id": 80575901,
@@ -1363,7 +1363,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1664
+    "aredlPosition": 1671
   },
   {
     "id": 81043147,
@@ -1739,7 +1739,7 @@ window.DEMONS = [
     "position": 43,
     "name": "alika",
     "difficulty": "Insane",
-    "rating": 17.06,
+    "rating": 17.05,
     "publisher": "2003devin",
     "creators": [
       "2003devin"
@@ -1932,7 +1932,7 @@ window.DEMONS = [
     "position": 48,
     "name": "Supersonic",
     "difficulty": "Insane",
-    "rating": 16.88,
+    "rating": 16.87,
     "publisher": "ZenthicAlpha",
     "creators": [
       "ZenthicAlpha"
