@@ -36,7 +36,7 @@ window.GOALS = [
   { player: "Dihmaster500", levelId: 27690100, best: 76, segments: [[23, 84], [41, 100]] }, // Slaughterhouse
   { player: "Dihmaster500", levelId: 82172844, best: 52, segments: [[80, 100]] }, // Cobwebs
   { player: "Dihmaster500", levelId: 23262780, best: 81, segments: [[28, 100]], note: "only 900 att so far" }, // Sakupen Hell
-  { player: "Dihmaster500", levelId: 76767195, best: 49, segments: [[24, 54], [46, 73], [67, 100]], note: "5.7k att" }, // FINAL FANTASY
+  { player: "Dihmaster500", levelId: 76767195, best: 51, segments: [[46, 100]], note: "10.8k att" }, // FINAL FANTASY
   { player: "Joancio", levelId: 10565740, best: 49, segments: [[41, 94]] }, // Bloodbath (on the list)
   // Nigel's, ported from his own list (his own recordings as the showcases)
   { player: "Nigel", levelId: 68668045, best: 39, segments: [[11, 53], [42, 100]], video: "https://youtu.be/Fuxe0O10s-E" }, // Congregation (on the list)
