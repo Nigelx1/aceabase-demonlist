@@ -141,6 +141,7 @@ window.SITE = {
     { name: "Jesus", nationality: "US" },
     { name: "Jaiden", nationality: "CA" },
     { name: "kamal", nationality: "CA" },
+    { name: "Diana", nationality: "US" },
   ],
 
   // Home page columns.

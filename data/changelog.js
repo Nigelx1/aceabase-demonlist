@@ -35,6 +35,14 @@ window.CHANGELOG = [
     "items": [
       {
         "kind": "note",
+        "text": "Diana also cleared BuTiTi II."
+      },
+      {
+        "kind": "note",
+        "text": "New member: Diana, from the US."
+      },
+      {
+        "kind": "note",
         "text": "Nigel also cleared Inane Demon."
       }
     ]
