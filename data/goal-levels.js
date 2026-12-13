@@ -550,37 +550,6 @@ window.GOAL_LEVELS = {
       "ink": "#472c1f"
     }
   },
-  "89743050": {
-    "name": "Inane Demon",
-    "publisher": "KiwiPenguin",
-    "difficulty": "Insane",
-    "rating": 15.3,
-    "levelId": 89743050,
-    "description": "will you be my april fool <3 #RateBurgerUniverse",
-    "requirementPercent": 100,
-    "videoUrl": "https://www.youtube.com/watch?v=I5dkVwV5D9c",
-    "gd": {
-      "length": "Long",
-      "objects": 17448,
-      "gameVersion": "2.1",
-      "inGameDifficulty": "Insane Demon",
-      "stars": 10,
-      "song": {
-        "id": "929914",
-        "name": "Brainzap",
-        "artist": "Kingbastard"
-      }
-    },
-    "thumbnailUrl": "https://i.ytimg.com/vi/I5dkVwV5D9c/maxresdefault.jpg",
-    "palette": {
-      "accent": "#d3691a",
-      "deep": "#3e230f",
-      "wash": "#fbf6f2",
-      "mist": "#f3e9e2",
-      "onAccent": "#ffffff",
-      "ink": "#47301f"
-    }
-  },
   "115157857": {
     "name": "ChillHome",
     "publisher": "G3Gelo",

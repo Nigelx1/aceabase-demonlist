@@ -31,6 +31,15 @@
 
 window.CHANGELOG = [
   {
+    "date": "2026-12-13",
+    "items": [
+      {
+        "kind": "note",
+        "text": "Nigel also cleared Inane Demon."
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "items": [
       {
