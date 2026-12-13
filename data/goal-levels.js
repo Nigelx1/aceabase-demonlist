@@ -277,6 +277,44 @@ window.GOAL_LEVELS = {
       "url": "https://geometrydash.wiki.gg/wiki/Slaughterhouse"
     }
   },
+  "36329434": {
+    "name": "ZAPHKIEL",
+    "publisher": "Darwin",
+    "difficulty": "Extreme",
+    "rating": 28.22,
+    "aredlPosition": 520,
+    "levelId": 36329434,
+    "description": "Hmm extreme demon 8) collab w/ noctafly (gameplay-verif)  updated for design and visual bugs <3",
+    "requirementPercent": 100,
+    "videoUrl": "https://www.youtube.com/watch?v=CAhcmYJ-qfU",
+    "gd": {
+      "length": "Long",
+      "objects": 65535,
+      "gameVersion": "2.2",
+      "inGameDifficulty": "Extreme Demon",
+      "stars": 10,
+      "song": {
+        "id": "690885",
+        "name": "Zaphkiel",
+        "artist": "ColchianCat"
+      }
+    },
+    "thumbnailUrl": "https://i.ytimg.com/vi/CAhcmYJ-qfU/maxresdefault.jpg",
+    "palette": {
+      "accent": "#cd6d0e",
+      "deep": "#3e260f",
+      "wash": "#fbf6f2",
+      "mist": "#f3ebe2",
+      "onAccent": "#ffffff",
+      "ink": "#47331f"
+    },
+    "writeup": {
+      "text": "ZAPHKIEL is a 2.1 Extreme Demon collaboration level by Darwin and Noctalium and published by the former, hack-verified by the latter. The level features detailed effects and is considered well-designed overall. As such, it is very distinctly rainbow-themed, along with levels like Astral Divinity and Allegiance.",
+      "source": "Geometry Dash Wiki",
+      "url": "https://geometrydash.wiki.gg/wiki/ZAPHKIEL",
+      "auto": true
+    }
+  },
   "38235367": {
     "name": "Quantum Processing",
     "publisher": "Riot",
