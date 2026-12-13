@@ -12,6 +12,45 @@
 // -----------------------------------------------------------------------------
 
 window.GOAL_LEVELS = {
+  "3979721": {
+    "name": "Cataclysm",
+    "publisher": "Ggb0y",
+    "difficulty": "Extreme",
+    "rating": 20.92,
+    "aredlPosition": 1563,
+    "levelId": 3979721,
+    "description": "Now w/ coins and extra death ,this level was sponsored by riot (verified)",
+    "requirementPercent": 100,
+    "videoUrl": "https://www.youtube.com/watch?v=X8-qbbo9Ucw",
+    "gd": {
+      "length": "Long",
+      "objects": 15214,
+      "gameVersion": "2.0",
+      "inGameDifficulty": "Extreme Demon",
+      "stars": 10,
+      "song": {
+        "id": "467339",
+        "name": "At the Speed of Light",
+        "artist": "Dimrain47",
+        "link": "https://geometrydashcontent.b-cdn.net/songs/467339.mp3"
+      }
+    },
+    "thumbnailUrl": "https://i.ytimg.com/vi/X8-qbbo9Ucw/maxresdefault.jpg",
+    "palette": {
+      "accent": "#f91f1f",
+      "deep": "#3e0f0f",
+      "wash": "#fbf2f2",
+      "mist": "#f3e2e2",
+      "onAccent": "#ffffff",
+      "ink": "#471f1f"
+    },
+    "writeup": {
+      "text": "Cataclysm (commonly abbreviated as Cata) is a 1.9/2.0 Extreme Demon level created and hack-verified by Ggb0y, published on 2 January 2015. It is a hell-themed level with an exclusively red, orange, and black colour palette. It was later buffed in Update 2.0 and verified by Riot in an update on 15 January 2016.",
+      "source": "Geometry Dash Wiki",
+      "url": "https://geometrydash.wiki.gg/wiki/Cataclysm",
+      "auto": true
+    }
+  },
   "10565740": {
     "name": "Bloodbath",
     "publisher": "Riot",
