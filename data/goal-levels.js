@@ -131,7 +131,7 @@ window.GOAL_LEVELS = {
     "name": "aftermath",
     "publisher": "IIExenityII",
     "difficulty": "Extreme",
-    "rating": 23.06,
+    "rating": 23.05,
     "aredlPosition": 1047,
     "levelId": 25610878,
     "description": "Who will survive the last part of the triology? Verified by DaMeister, originally verified by Gonchus",
@@ -458,6 +458,37 @@ window.GOAL_LEVELS = {
       "text": "A slow-burn descent into timing hell. Presta wraps you in barely-lit blues and near-invisible passages, lulls you with methodical cube and ball work - then the drop at 42% detonates into double- and quadruple-speed chaos in searing orange. There's no ship section the whole way through, and it earned an Epic rating without breaking the base 40,000-object cap. Floofle verified it in April 2021, fluking it from 58%, and that drop went on to spawn the 'Congregation Jumpscare' meme, where clips of unrelated levels suddenly cut into it. It peaked at #35 on the Demonlist before falling to the Legacy List in January 2025.",
       "source": "Geometry Dash Wiki",
       "url": "https://geometrydash.wiki.gg/wiki/Congregation"
+    }
+  },
+  "72240540": {
+    "name": "Super Mario Wave",
+    "publisher": "Toma36",
+    "difficulty": "Insane",
+    "rating": 16.22,
+    "levelId": 72240540,
+    "description": "[?] An absolute joke remake of Sonic Wave [?][#] With different gameplay & theme [#][?] Mama Mia [?][#][#]",
+    "requirementPercent": 100,
+    "videoUrl": "https://www.youtube.com/watch?v=dAVqGN9WKDU",
+    "gd": {
+      "length": "XL",
+      "objects": 44099,
+      "gameVersion": "2.1",
+      "inGameDifficulty": "Insane Demon",
+      "stars": 10,
+      "song": {
+        "id": "908247",
+        "name": "Rebirth Blaster",
+        "artist": "PlexityMusic"
+      }
+    },
+    "thumbnailUrl": "https://i.ytimg.com/vi/dAVqGN9WKDU/maxresdefault.jpg",
+    "palette": {
+      "accent": "#a98b04",
+      "deep": "#3e350f",
+      "wash": "#fbf9f2",
+      "mist": "#f3f0e2",
+      "onAccent": "#ffffff",
+      "ink": "#47401f"
     }
   },
   "76767195": {
