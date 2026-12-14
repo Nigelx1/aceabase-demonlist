@@ -34,6 +34,14 @@ window.CHANGELOG = [
     "date": "2026-12-14",
     "items": [
       {
+        "kind": "note",
+        "text": "Super LJ also cleared Super Mario Wave."
+      },
+      {
+        "kind": "note",
+        "text": "New member: Super LJ, from the US."
+      },
+      {
         "kind": "add",
         "demon": "Super Mario Wave",
         "demonId": 72240540,

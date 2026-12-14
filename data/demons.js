@@ -2039,6 +2039,12 @@ window.DEMONS = [
         "progress": 100,
         "nationality": "US",
         "subdivision": null
+      },
+      {
+        "player": "Super LJ",
+        "progress": 100,
+        "nationality": "US",
+        "subdivision": null
       }
     ],
     "gd": {
