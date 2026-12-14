@@ -45,10 +45,9 @@ window.GOAL_LEVELS = {
       "ink": "#471f1f"
     },
     "writeup": {
-      "text": "Cataclysm (commonly abbreviated as Cata) is a 1.9/2.0 Extreme Demon level created and hack-verified by Ggb0y, published on 2 January 2015. It is a hell-themed level with an exclusively red, orange, and black colour palette. It was later buffed in Update 2.0 and verified by Riot in an update on 15 January 2016.",
+      "text": "'U NEED TO REST...' say the walls of the final ship. Ggb0y's level, published on January 2, 2015, is credited with popularizing the red-and-black hell theme in extremes, and it leans on ship and wave: a forgiving half-speed cube gives way to a double-speed wave of tight spaces and size portals, a triple-speed ship full of invisible portals and a mirrored half-speed ship into a dual. Ggb0y hack-verified it, and Giron, on May 14, 2015, is deemed its first legitimate victor; Riot verified the buffed 2.0 version, with three coins and an 'extra death', on stream on January 15, 2016. By 2.2, it was often called the ideal beginner extreme.",
       "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/Cataclysm",
-      "auto": true
+      "url": "https://geometrydash.wiki.gg/wiki/Cataclysm"
     }
   },
   "10565740": {
@@ -121,10 +120,9 @@ window.GOAL_LEVELS = {
       "ink": "#471f1f"
     },
     "writeup": {
-      "text": "Sakupen Hell is a 1.9/2.0 Extreme Demon level by Noobas, which he hack-verified. It was created to challenge both Riot and Cyclic, who, at the time, were considered the best players in the game. Another player, TrusTa, later verified Sakupen Hell legitimately and published it on 14 August 2016.",
+      "text": "A 'challenge for Cyclic and Riot,' Noobas called it. Exposed for hacking, he built Sakupen Hell and openly hack-verified it in June 2015, claiming the right to, since Cataclysm had been hack-verified too. It's fifty seconds long, set to mr-jazzman's Iron God remix, and its difficulty comes from critical timing and insane wave parts, starting with a one-second triple-speed mini-wave; its easiest stretch is a half-speed dual of controlled spam. Riot tried it and stepped down. TrusTa re-uploaded it with a slightly wider first mini-wave, verified it in 22,199 attempts and published it on August 14, 2016. It went on to end Bloodbath's year-long reign at #1.",
       "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/Sakupen_Hell",
-      "auto": true
+      "url": "https://geometrydash.wiki.gg/wiki/Sakupen_Hell"
     }
   },
   "25610878": {
@@ -160,10 +158,9 @@ window.GOAL_LEVELS = {
       "ink": "#471f1f"
     },
     "writeup": {
-      "text": "aftermath (also known as Afterclysm) is a 1.9/2.0 Extreme Demon mega-collaboration level by Exenity, initially verified by Satcho, with an update verified by DaMeister. It is the third and final instalment of the 'Apocalyptic Trilogy' of hell-themed Extreme Demon levels, after Cataclysm and Bloodbath, following the former levels in music, gameplay and design.",
+      "text": "Hell, part three. Exenity's megacollab, also called Afterclysm, closes the Apocalyptic Trilogy on the same Dimrain47 song, picking it up at Bloodbath's last part, and most of its parts draw heavily on Cataclysm: remakes of its first wave and first UFO, and a dark, very fast ship from the old version, one of the hardest parts, especially at 60Hz. Past a 'GG?' and a 'FIN', a narrow wave and a normal-speed mini-ship still wait. A hacked verification kept it unrated until Satcho's legitimate one, though Gonchus had apparently beaten it for real first, on August 30, 2016. DaMeister verified an official update before its 2022 move to Exenity's account.",
       "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/aftermath",
-      "auto": true
+      "url": "https://geometrydash.wiki.gg/wiki/aftermath"
     }
   },
   "26681070": {
@@ -309,10 +306,9 @@ window.GOAL_LEVELS = {
       "ink": "#47331f"
     },
     "writeup": {
-      "text": "ZAPHKIEL is a 2.1 Extreme Demon collaboration level by Darwin and Noctalium and published by the former, hack-verified by the latter. The level features detailed effects and is considered well-designed overall. As such, it is very distinctly rainbow-themed, along with levels like Astral Divinity and Allegiance.",
+      "text": "Die at 91% and it tells you to 'go back at easy demon noob.' Darwin and Noctalium's collab is distinctly rainbow-themed and full of Darwin's detailed effects. Its drop is a run of fast game-mode switches, with a lava-and-volcano triple-speed ship later on, and the many tight waves are the hardest part, by Noctalium's account and many players'. Noctalium, then NoctaFly, seemingly verified it on August 1, 2017, and it entered the Demonlist at #4 four days later, but that November he confessed to hacking it. That left Sunix, who beat it on August 9 and dedicated the run to Riot, as its first legitimate victor.",
       "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/ZAPHKIEL",
-      "auto": true
+      "url": "https://geometrydash.wiki.gg/wiki/ZAPHKIEL"
     }
   },
   "38235367": {
@@ -489,6 +485,11 @@ window.GOAL_LEVELS = {
       "mist": "#f3f0e2",
       "onAccent": "#ffffff",
       "ink": "#47401f"
+    },
+    "writeup": {
+      "text": "Sonic Wave, played for laughs. Toma36's description calls it 'an absolute joke remake,' with different gameplay and theme. It came out in August 2021. Set to PlexityMusic's Rebirth Blaster, it has 44,099 objects in brown and a mix of other colors. The wiki counts it among the rated remakes and sequels of Sonic Wave, and it was first filed as a Nine Circles 'extra,' thought to have too little of the genre's concentric flashing, until a closer look found it barely meets the requirements.",
+      "source": "Geometry Dash Wiki",
+      "url": "https://geometrydash.wiki.gg/wiki/Nine_Circles_Levels"
     }
   },
   "76767195": {
@@ -510,6 +511,11 @@ window.GOAL_LEVELS = {
         "name": "Her Name Is ???Lady",
         "artist": "treepalm"
       }
+    },
+    "writeup": {
+      "text": "Final Destination's last stretch, with the hell put back in. icedcave's sequel to his Final Destination went up in December 2021 on the account of telepracity, who had verified the original. It's that level's last 9%, except the '8 Jumps of Hell' - eight near-frame-perfect mini-cube jumps from Silent clubstep, the section that inspired both levels - come unnerfed instead of nerfed. It's set to Tree Palm's Her Name Is Yubin Lady, and its description just says 'i give up.'",
+      "source": "Geometry Dash Wiki",
+      "url": "https://geometrydash.wiki.gg/wiki/Final_Destination"
     }
   },
   "81148582": {
@@ -579,6 +585,11 @@ window.GOAL_LEVELS = {
       "mist": "#f3e8e2",
       "onAccent": "#ffffff",
       "ink": "#472c1f"
+    },
+    "writeup": {
+      "text": "Thirty seconds, start to finish. Taika built the gameplay and NineDice decorated it with abandoned corridors, mines and the cobwebs that name it - click right at the start and its orange turns purple. A mini-cube threads tight timings between spikes and orbs, then the drop at 30% unleashes a fast-paced mix of ship, UFO, robot and wave parts. Once projected as a top 10, it was nerfed, and Cursed verified it in July 2022 after 34,203 attempts. Rated two and a half years later, in December 2024, it was the shortest Extreme Demon in history, and the Demonlist placed it at #111 the next month.",
+      "source": "Geometry Dash Wiki",
+      "url": "https://geometrydash.wiki.gg/wiki/Cobwebs"
     }
   },
   "115157857": {

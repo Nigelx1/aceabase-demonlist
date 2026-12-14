@@ -39,10 +39,20 @@ window.WRITEUPS = {
     "source": "Geometry Dash Wiki",
     "url": "https://geometrydash.wiki.gg/wiki/Ragnarok"
   },
+  "64175406": {
+    "text": "The challenge behind Final Destination. icedcave put this cube challenge up on his account in 2020, set to Tree Palm's Her Name Is Yubin Lady, then built it out into a full version, Final Destination: a pink-and-black extreme over three and a half minutes long that includes a nerfed take on Silent clubstep's '8 Jumps of Hell' and was verified by telepracity on December 29, 2020. Final Destination's sequel, FINAL FANTASY, went up on telepracity's account. SeptaGon7, known for his progress on Silent clubstep, has beaten the challenge.",
+    "source": "Geometry Dash Wiki",
+    "url": "https://geometrydash.wiki.gg/wiki/Final_Destination"
+  },
   "79997992": {
     "text": "Nothing but the robot. Kiba's minimalist extreme never leaves one game mode, built on precise spike-corner jumps and orbs that need a double click - or, at 74%, a triple. A half-speed mini-robot crosses a pale, dreamlike first half to Creo's Slow Down, then the screen fades through white to black for a faster, darker second half, and near the end your robot vanishes as the level fades out. Moosh and MrSpaghetti both gave up the verification before Eiruni (now kiseta) finished it in May 2022, and that June it became the first Demonlist level with only robot gameplay.",
     "source": "Geometry Dash Wiki",
     "url": "https://geometrydash.wiki.gg/wiki/Shardscapes"
+  },
+  "68908396": {
+    "text": "Welcome to icy hell, says the description. Published by TrueParadoxTeam, this collab set to cYsmix's Fright March has you escaping a collapsing cave high up in the frozen mountains, and it was one of the hardest art-style extremes of its time. Its gameplay is known for a wide array of gimmicks and structuring quirks - double clicks throughout, the final wave and the iconic toggle orb ship at 64%. Verified by khrizmass in May 2021, it entered the Demonlist at #20 that June, and npesta beat it for EricVanWilderman's 12 Demons of Christmas in 2023.",
+    "source": "AREDL",
+    "url": "https://aredl.net/list/68908396"
   },
   "68688849": {
     "text": "Sonic Wave, redressed for 2.0. After his infamous 98% on his own buffed Sonic Wave in 2016, Mefewe had FunnyGame and Serponge decorate a remake for him to verify, originally called Alter Sonic Wave - but he never got past 55%, and it sat mostly dormant for five years. Moosh finally verified the official, Serponge-approved version on April 28, 2021, and it was rated Epic the same day. Under its new teal, blue and purple look, the gameplay is virtually Cyclic's original, set to F-777's Sonic Blaster, and it entered the Demonlist just above Sonic Wave itself.",
@@ -164,6 +174,11 @@ window.WRITEUPS = {
     "source": "Geometry Dash Wiki",
     "url": "https://geometrydash.wiki.gg/wiki/Acropolis"
   },
+  "139861912": {
+    "text": "Heliopolis, but possible. KazaGD's joke remake of MindCap's Heliopolis - the half-speed timing megacollab meant to be the hardest level in the game - kept its song, Bee Hunter's Apoplexy, and was rated Insane Demon. Kaza made the layout; nexel, krynio, shyne, foody, Kaza again, airu, ryoui and elirpscalion decorated it, in that order. The plan was to finish in a week - impossible, it turned out; it took about two to three. Abdieldevil, one of Heliopolis's original verifiers, verified it in May 2026.",
+    "source": "Geometry Dash Wiki",
+    "url": "https://geometrydash.wiki.gg/wiki/Heliopolis"
+  },
   "95383256": {
     "text": "Two years, one megacollab. Subpixel's project was a fresh start - new song, new theme - after the canceled 'Percikan Warna', and with Gr4phite and Kop07 co-hosting, more than twenty creators split its gameplay and decoration. The result is a pastel tour set to Miyolophone's World Box - a blue mountain over green fields, a pink town, Japanese lettering, a purple pagoda against a city skyline - verified by Ijneb and released in October 2023. Subpixel billed it as a mid-high Insane Demon, and it was rated that December.",
     "source": "Subpixel's showcase",
@@ -229,6 +244,11 @@ window.WRITEUPS = {
     "source": "Geometry Dash Wiki",
     "url": "https://geometrydash.wiki.gg/wiki/Poltergeist"
   },
+  "5232805": {
+    "text": "'My Hardest Level Ever!!! PLS DEMON!' So began the first description of Ruf's level, which also thanked Razor for help with the ship part. Set to ShadowBeatzInc's Death Note Dubstep, it went up in February 2015. A later description reads 'Thank u really much for My first Demon! I decided to make it a bit Harder! hehe'. Players tag it for chokepoints, wave and fast clicking, with long half-speed stretches.",
+    "source": "GDHistory",
+    "url": "https://history.geometrydash.eu/level/5232805/"
+  },
   "4957691": {
     "text": "Bright, busy and built on TheFatRat's Windfall. WOOGI1411 published it on February 15, 2015, saying he'd finally verified it in about 2,000 attempts, tests included, and soon buffed it slightly. Crowded decoration, narrow flying and stacks of timings do the damage: after the drop, a symmetrical dual runs at triple speed through deliberately bright colors, and the last straight-fly ship has ended many runs. A copied version of the song kept it unfeatured until WOOGI swapped in TheFatRat's own Newgrounds upload; the feature came on March 9, 2020.",
     "source": "Geometry Dash Wiki",
@@ -243,6 +263,11 @@ window.WRITEUPS = {
     "text": "Step right up. DavJT's sequel to CraZy, built with N R G, opens with a ship through red-and-gray machinery and rolls through N R G's gold-trimmed circus to a carousel labeled CRAZY. Later, a ship boss fight pits you against an evil clown riding a spider-legged walker, hurling fireballs and its own head, and the finale changes game mode with every input. DavJT verified and published it on July 20, 2018, to DirtyPaws's remix of Come To The Circus, and it was rated Epic that August.",
     "source": "Geometry Dash Wiki",
     "url": "https://geometrydash.wiki.gg/wiki/CraZy_II"
+  },
+  "89743050": {
+    "text": "One letter short of Insane. KiwiPenguin found Kingbastard's Brainzap on Newgrounds and thought a quirky level of insanely repetitive gameplay would be funny, but admits going a little too far with the joke and putting a little too much effort into the decoration. KiwiPenguin verified it and called it actually really hard. Its April 1, 2023 release was a coincidence: the finished level had waited a month to come out alongside a new layout. It was rated on April 20, news the showcase greeted with a row of question marks.",
+    "source": "KiwiPenguin's showcase",
+    "url": "https://www.youtube.com/watch?v=I5dkVwV5D9c"
   },
   "4545425": {
     "text": "No moves left. Nox's 1.9 level, set to KzX's Stalemate, runs from red and gold gears on black through a wave in dark red halls of sawblades, green-and-purple and red-and-yellow brick and a near-black stretch of scattered colored blocks and orbs, to a closing dual ship among saws. Players say its difficulty lies in UFO, ship and memory. 'Wow. This was tough to beat,' Nox wrote, calling it the first level with the song. Its super-buffed remake, Stalemate Redux, debuted at #1 on the Demonlist in September 2017.",
