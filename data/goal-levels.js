@@ -456,42 +456,6 @@ window.GOAL_LEVELS = {
       "url": "https://geometrydash.wiki.gg/wiki/Congregation"
     }
   },
-  "72240540": {
-    "name": "Super Mario Wave",
-    "publisher": "Toma36",
-    "difficulty": "Insane",
-    "rating": 16.22,
-    "levelId": 72240540,
-    "description": "[?] An absolute joke remake of Sonic Wave [?][#] With different gameplay & theme [#][?] Mama Mia [?][#][#]",
-    "requirementPercent": 100,
-    "videoUrl": "https://www.youtube.com/watch?v=dAVqGN9WKDU",
-    "gd": {
-      "length": "XL",
-      "objects": 44099,
-      "gameVersion": "2.1",
-      "inGameDifficulty": "Insane Demon",
-      "stars": 10,
-      "song": {
-        "id": "908247",
-        "name": "Rebirth Blaster",
-        "artist": "PlexityMusic"
-      }
-    },
-    "thumbnailUrl": "https://i.ytimg.com/vi/dAVqGN9WKDU/maxresdefault.jpg",
-    "palette": {
-      "accent": "#a98b04",
-      "deep": "#3e350f",
-      "wash": "#fbf9f2",
-      "mist": "#f3f0e2",
-      "onAccent": "#ffffff",
-      "ink": "#47401f"
-    },
-    "writeup": {
-      "text": "Sonic Wave, played for laughs. Toma36's description calls it 'an absolute joke remake,' with different gameplay and theme. It came out in August 2021. Set to PlexityMusic's Rebirth Blaster, it has 44,099 objects in brown and a mix of other colors. The wiki counts it among the rated remakes and sequels of Sonic Wave, and it was first filed as a Nine Circles 'extra,' thought to have too little of the genre's concentric flashing, until a closer look found it barely meets the requirements.",
-      "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/Nine_Circles_Levels"
-    }
-  },
   "76767195": {
     "name": "FINAL FANTASY",
     "publisher": "telepracity",

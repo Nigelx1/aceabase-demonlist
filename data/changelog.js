@@ -31,6 +31,18 @@
 
 window.CHANGELOG = [
   {
+    "date": "2026-12-14",
+    "items": [
+      {
+        "kind": "add",
+        "demon": "Super Mario Wave",
+        "demonId": 72240540,
+        "at": 50,
+        "text": "Nigel's clear"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "items": [
       {

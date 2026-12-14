@@ -2018,8 +2018,46 @@ window.DEMONS = [
     "aredlPosition": null
   },
   {
-    "id": 7054561,
+    "id": 72240540,
     "position": 50,
+    "name": "Super Mario Wave",
+    "difficulty": "Insane",
+    "rating": 16.22,
+    "publisher": "Toma36",
+    "creators": [
+      "Toma36"
+    ],
+    "verifier": "Nigel",
+    "videoUrl": "https://www.youtube.com/watch?v=dAVqGN9WKDU",
+    "thumbnailUrl": "https://i.ytimg.com/vi/dAVqGN9WKDU/maxresdefault.jpg",
+    "levelId": 72240540,
+    "description": "[?] An absolute joke remake of Sonic Wave [?][#] With different gameplay & theme [#][?] Mama Mia [?][#][#]",
+    "requirementPercent": 100,
+    "records": [
+      {
+        "player": "Nigel",
+        "progress": 100,
+        "nationality": "US",
+        "subdivision": null
+      }
+    ],
+    "gd": {
+      "length": "XL",
+      "objects": 44099,
+      "gameVersion": "2.1",
+      "inGameDifficulty": "Insane Demon",
+      "song": {
+        "id": "908247",
+        "name": "Rebirth Blaster",
+        "artist": "PlexityMusic"
+      },
+      "songOfficial": false
+    },
+    "aredlPosition": null
+  },
+  {
+    "id": 7054561,
+    "position": 51,
     "name": "Poltergeist",
     "difficulty": "Insane",
     "rating": 15.95,
@@ -2069,7 +2107,7 @@ window.DEMONS = [
   },
   {
     "id": 5232805,
-    "position": 51,
+    "position": 52,
     "name": "Death Note",
     "difficulty": "Insane",
     "rating": 15.92,
@@ -2108,7 +2146,7 @@ window.DEMONS = [
   },
   {
     "id": 4957691,
-    "position": 52,
+    "position": 53,
     "name": "Windy Landscape",
     "difficulty": "Insane",
     "rating": 15.78,
@@ -2153,7 +2191,7 @@ window.DEMONS = [
   },
   {
     "id": 56568010,
-    "position": 53,
+    "position": 54,
     "name": "Magma Bound",
     "difficulty": "Insane",
     "rating": 15.78,
@@ -2204,7 +2242,7 @@ window.DEMONS = [
   },
   {
     "id": 47620786,
-    "position": 54,
+    "position": 55,
     "name": "CraZy II",
     "difficulty": "Insane",
     "rating": 15.3,
@@ -2249,7 +2287,7 @@ window.DEMONS = [
   },
   {
     "id": 89743050,
-    "position": 55,
+    "position": 56,
     "name": "Inane Demon",
     "difficulty": "Insane",
     "rating": 15.3,
@@ -2293,7 +2331,7 @@ window.DEMONS = [
   },
   {
     "id": 4545425,
-    "position": 56,
+    "position": 57,
     "name": "Stalemate",
     "difficulty": "Insane",
     "rating": 15.21,
@@ -2338,7 +2376,7 @@ window.DEMONS = [
   },
   {
     "id": 43945511,
-    "position": 57,
+    "position": 58,
     "name": "Game Time",
     "difficulty": "Insane",
     "rating": 15.07,
