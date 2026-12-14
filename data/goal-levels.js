@@ -666,6 +666,11 @@ window.GOAL_LEVELS = {
       "length": "Long",
       "gameVersion": "2.2",
       "stars": 0
+    },
+    "writeup": {
+      "text": "Jupiter My Favourite, nerfed down to an easy Extreme - Nigel gave it the same treatment his Solar gave Solar Flare. The original is Akunakunn's blue and yellow 2.1 Extreme, verified by Leslie: a solo memory level full of doodle-like designs and wacky gameplay structures and gimmicks, most notably its wave at 24%, running one to two minutes over a balanced mix of game modes.",
+      "source": "AREDL",
+      "url": "https://aredl.net/list/92466083"
     }
   }
 };
