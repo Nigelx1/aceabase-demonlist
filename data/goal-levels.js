@@ -418,6 +418,37 @@ window.GOAL_LEVELS = {
       "url": "https://geometrydash.wiki.gg/wiki/Astral_Divinity"
     }
   },
+  "59626284": {
+    "name": "Future Funk II",
+    "publisher": "JonathanGD",
+    "difficulty": "Insane",
+    "rating": 17.85,
+    "levelId": 59626284,
+    "description": "Remember when Future Funk won the Best XL Demon in 2.1 Awards? Well, here it is again! A sequel of Future Funk that you're all waiting for!",
+    "requirementPercent": 100,
+    "videoUrl": "https://www.youtube.com/watch?v=-_ovZu14-Ts",
+    "gd": {
+      "length": "XL",
+      "objects": 65535,
+      "gameVersion": "2.2",
+      "inGameDifficulty": "Insane Demon",
+      "stars": 10,
+      "song": {
+        "id": "787153",
+        "name": "Ouais Ouais (ft. SlyLeaf)",
+        "artist": "LemKuuja"
+      }
+    },
+    "thumbnailUrl": "https://i.ytimg.com/vi/-_ovZu14-Ts/maxresdefault.jpg",
+    "palette": {
+      "accent": "#eb5306",
+      "deep": "#3e1e0f",
+      "wash": "#fbf5f2",
+      "mist": "#f3e8e2",
+      "onAccent": "#ffffff",
+      "ink": "#472c1f"
+    }
+  },
   "68668045": {
     "name": "Congregation",
     "publisher": "Presta",
