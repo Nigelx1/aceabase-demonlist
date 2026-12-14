@@ -45,7 +45,7 @@ window.GOALS = [
   { player: "Nigel", levelId: 153397087, best: 6 }, // Neptune My Favourite
   { player: "Nigel", levelId: 3979721, best: 48, segments: [[43, 100]] }, // Cataclysm (on the list)
   { player: "Nigel", levelId: 36329434, best: 31 }, // ZAPHKIEL
-  { player: "Nigel", levelId: 59626284, best: 65, segments: [[60, 83], [82, 100]] }, // Future Funk II
+  { player: "Nigel", levelId: 59626284, best: 65, segments: [[60, 87], [82, 100]] }, // Future Funk II
   { player: "zinglebob238", levelId: 38235367, best: 58, segments: [[48, 100]] }, // Quantum Processing (on the list)
   { player: "zinglebob238", levelId: 25610878, best: 41, segments: [[52, 100]] }, // aftermath
   { player: "pixl", levelId: 26681070, best: 32, segments: [[32, 47], [46, 100]] }, // Sonic Wave (on the list)
