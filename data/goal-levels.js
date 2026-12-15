@@ -168,7 +168,7 @@ window.GOAL_LEVELS = {
     "publisher": "lsunix",
     "difficulty": "Extreme",
     "rating": 29.84,
-    "aredlPosition": 403,
+    "aredlPosition": 402,
     "levelId": 26681070,
     "description": "Mythical Demon by Cyclic! Video on my YouTube.",
     "requirementPercent": 100,
