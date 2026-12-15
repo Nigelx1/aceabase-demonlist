@@ -69,7 +69,7 @@ window.DEMONS = [
     "position": 2,
     "name": "Renevant",
     "difficulty": "Extreme",
-    "rating": 33.79,
+    "rating": 33.76,
     "publisher": "nikroplays",
     "creators": [
       "nikroplays"
@@ -187,7 +187,7 @@ window.DEMONS = [
     "position": 5,
     "name": "Shardscapes",
     "difficulty": "Extreme",
-    "rating": 32.76,
+    "rating": 32.78,
     "publisher": "ItzKiba",
     "creators": [
       "ItzKiba"
@@ -336,14 +336,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 402
+    "aredlPosition": 401
   },
   {
     "id": 26681070,
     "position": 9,
     "name": "Sonic Wave",
     "difficulty": "Extreme",
-    "rating": 29.83,
+    "rating": 29.84,
     "publisher": "lSunix",
     "creators": [
       "lSunix"
@@ -375,14 +375,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 403
+    "aredlPosition": 402
   },
   {
     "id": 28220417,
     "position": 10,
     "name": "Yatagarasu ",
     "difficulty": "Extreme",
-    "rating": 29.95,
+    "rating": 29.94,
     "publisher": "TrusTa",
     "creators": [
       "TrusTa"
@@ -414,14 +414,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 410
+    "aredlPosition": 409
   },
   {
     "id": 27122654,
     "position": 11,
     "name": "Artificial Ascent",
     "difficulty": "Extreme",
-    "rating": 28,
+    "rating": 27.99,
     "publisher": "ViPriN",
     "creators": [
       "ViPriN"
@@ -499,7 +499,7 @@ window.DEMONS = [
     "position": 13,
     "name": "Quantum Processing",
     "difficulty": "Extreme",
-    "rating": 27.03,
+    "rating": 27.02,
     "publisher": "Riot",
     "creators": [
       "Riot"
@@ -532,7 +532,7 @@ window.DEMONS = [
     "position": 14,
     "name": "Hatred",
     "difficulty": "Extreme",
-    "rating": 26.88,
+    "rating": 26.86,
     "publisher": "AZuLer4",
     "creators": [
       "AZuLer4"
@@ -1299,7 +1299,7 @@ window.DEMONS = [
     "position": 32,
     "name": "Dragonlocked",
     "difficulty": "Insane",
-    "rating": 20.11,
+    "rating": 20.16,
     "publisher": "FrostDragonGD",
     "creators": [
       "FrostDragonGD"
@@ -1673,7 +1673,7 @@ window.DEMONS = [
     "position": 41,
     "name": "Invisible Deadlocked",
     "difficulty": "Insane",
-    "rating": 18.65,
+    "rating": 18.63,
     "publisher": "KrmaL",
     "creators": [
       "KrmaL"
@@ -1900,7 +1900,7 @@ window.DEMONS = [
     "position": 47,
     "name": "Dream Travel",
     "difficulty": "Insane",
-    "rating": 16.8,
+    "rating": 16.79,
     "publisher": "SuprianGD ",
     "creators": [
       "SuprianGD "
@@ -1938,7 +1938,7 @@ window.DEMONS = [
     "position": 48,
     "name": "Supersonic",
     "difficulty": "Insane",
-    "rating": 16.87,
+    "rating": 16.88,
     "publisher": "ZenthicAlpha",
     "creators": [
       "ZenthicAlpha"
@@ -2066,7 +2066,7 @@ window.DEMONS = [
     "position": 51,
     "name": "Poltergeist",
     "difficulty": "Insane",
-    "rating": 15.95,
+    "rating": 15.96,
     "publisher": "Andromeda GMD",
     "creators": [
       "Andromeda GMD"
@@ -2296,7 +2296,7 @@ window.DEMONS = [
     "position": 56,
     "name": "Inane Demon",
     "difficulty": "Insane",
-    "rating": 15.3,
+    "rating": 15.29,
     "publisher": "KiwiPenguin",
     "creators": [
       "KiwiPenguin"
