@@ -343,7 +343,7 @@ window.DEMONS = [
     "position": 9,
     "name": "Sonic Wave",
     "difficulty": "Extreme",
-    "rating": 29.84,
+    "rating": 29.85,
     "publisher": "lSunix",
     "creators": [
       "lSunix"
@@ -421,7 +421,7 @@ window.DEMONS = [
     "position": 11,
     "name": "Artificial Ascent",
     "difficulty": "Extreme",
-    "rating": 27.99,
+    "rating": 27.98,
     "publisher": "ViPriN",
     "creators": [
       "ViPriN"
@@ -532,7 +532,7 @@ window.DEMONS = [
     "position": 14,
     "name": "Hatred",
     "difficulty": "Extreme",
-    "rating": 26.86,
+    "rating": 26.87,
     "publisher": "AZuLer4",
     "creators": [
       "AZuLer4"
@@ -687,7 +687,7 @@ window.DEMONS = [
     "position": 18,
     "name": "Fusion Z",
     "difficulty": "Extreme",
-    "rating": 24.52,
+    "rating": 24.51,
     "publisher": "PlebKIngdom",
     "creators": [
       "PlebKIngdom"
@@ -725,7 +725,7 @@ window.DEMONS = [
     "position": 19,
     "name": "Bloodbath",
     "difficulty": "Extreme",
-    "rating": 23.98,
+    "rating": 23.97,
     "publisher": "Riot",
     "creators": [
       "Riot"
@@ -912,7 +912,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1264
+    "aredlPosition": 1263
   },
   {
     "id": 30219145,
@@ -951,7 +951,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1441
+    "aredlPosition": 1442
   },
   {
     "id": 71728635,
@@ -1255,7 +1255,7 @@ window.DEMONS = [
     "position": 31,
     "name": "Through The Decay",
     "difficulty": "Extreme",
-    "rating": 20.1,
+    "rating": 20.11,
     "publisher": "sparktwo",
     "creators": [
       "sparktwo"
@@ -2021,7 +2021,7 @@ window.DEMONS = [
     "position": 50,
     "name": "Denouement",
     "difficulty": "Insane",
-    "rating": 16.6,
+    "rating": 16.59,
     "publisher": "Synactive GD",
     "creators": [
       "Synactive GD"
