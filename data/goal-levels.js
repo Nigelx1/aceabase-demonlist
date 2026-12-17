@@ -25,15 +25,15 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Long",
       "objects": 15214,
+      "gameVersion": "2.0",
       "inGameDifficulty": "Extreme Demon",
+      "stars": 10,
       "song": {
         "id": "467339",
         "name": "At the Speed of Light",
         "artist": "Dimrain47",
         "link": "https://geometrydashcontent.b-cdn.net/songs/467339.mp3"
-      },
-      "gameVersion": "2.0",
-      "stars": 10
+      }
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/X8-qbbo9Ucw/maxresdefault.jpg",
     "palette": {
@@ -138,15 +138,15 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Long",
       "objects": 16107,
+      "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon",
+      "stars": 10,
       "song": {
         "id": "467339",
         "name": "At the Speed of Light",
         "artist": "Dimrain47",
         "link": "https://geometrydashcontent.b-cdn.net/songs/467339.mp3"
-      },
-      "gameVersion": "2.1",
-      "stars": 10
+      }
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/VnRtCK6C50A/maxresdefault.jpg",
     "palette": {
@@ -213,14 +213,14 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "XL",
       "objects": 65535,
+      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
+      "stars": 10,
       "song": {
         "id": "63082",
         "name": "Surface",
         "artist": "Dimrain47"
-      },
-      "gameVersion": "2.2",
-      "stars": 10
+      }
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/zmKI2rqyQyU/maxresdefault.jpg",
     "palette": {
@@ -287,14 +287,14 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Long",
       "objects": 65535,
+      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
+      "stars": 10,
       "song": {
         "id": "690885",
         "name": "Zaphkiel",
         "artist": "ColchianCat"
-      },
-      "gameVersion": "2.2",
-      "stars": 10
+      }
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/CAhcmYJ-qfU/maxresdefault.jpg",
     "palette": {
@@ -324,8 +324,8 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Long",
       "objects": 21269,
-      "inGameDifficulty": "Extreme Demon",
       "gameVersion": "2.1",
+      "inGameDifficulty": "Extreme Demon",
       "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/7Kxm2eOPg5I/maxresdefault.jpg",
@@ -495,14 +495,14 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Long",
       "objects": 39561,
+      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
+      "stars": 10,
       "song": {
         "id": "1004589",
         "name": "Sweater Weather (Dako Remix)",
         "artist": "d3codeftw"
-      },
-      "gameVersion": "2.2",
-      "stars": 10
+      }
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/sVjC-qvuSTc/maxresdefault.jpg",
     "palette": {
@@ -566,9 +566,9 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=7j1JSTXHbrY",
     "gd": {
-      "inGameDifficulty": "Insane",
       "length": "XL",
       "gameVersion": "2.2",
+      "inGameDifficulty": "Insane",
       "stars": 0,
       "song": {
         "id": "1233480",
@@ -600,10 +600,10 @@ window.GOAL_LEVELS = {
     "description": "Insane Demon version of Solar Flare",
     "requirementPercent": 100,
     "gd": {
-      "inGameDifficulty": "Insane",
       "length": "Long",
       "objects": 63250,
       "gameVersion": "2.2",
+      "inGameDifficulty": "Insane",
       "stars": 0,
       "song": {
         "id": "493898",
