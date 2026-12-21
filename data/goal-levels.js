@@ -371,12 +371,50 @@ window.GOAL_LEVELS = {
       "url": "https://geometrydash.wiki.gg/wiki/Bloodlust"
     }
   },
+  "45239692": {
+    "name": "The Lost Existence",
+    "publisher": "JonathanGD",
+    "difficulty": "Extreme",
+    "rating": null,
+    "aredlPosition": 1548,
+    "levelId": 45239692,
+    "description": "#levelution | My first attempt at making a 31k objects level that was made in 2 weeks | Verified by Luqualizer | Fixed 144hz & 240hz bugs!",
+    "requirementPercent": 100,
+    "videoUrl": "https://www.youtube.com/watch?v=b6IzIxe3fbY",
+    "gd": {
+      "length": "XL",
+      "objects": 31501,
+      "gameVersion": "2.2",
+      "inGameDifficulty": "Extreme Demon",
+      "stars": 10,
+      "song": {
+        "id": "669275",
+        "name": "Within The Sadness (1f1n1ty RMX)",
+        "artist": "1f1n1ty"
+      }
+    },
+    "thumbnailUrl": "https://i.ytimg.com/vi/b6IzIxe3fbY/maxresdefault.jpg",
+    "palette": {
+      "accent": "#f91f1f",
+      "deep": "#3e0f0f",
+      "wash": "#fbf2f2",
+      "mist": "#f3e2e2",
+      "onAccent": "#ffffff",
+      "ink": "#471f1f"
+    },
+    "writeup": {
+      "text": "The Lost Existence (TLE) is a 2.1 Extreme Demon by JonathanGD, verified by Luqualizer. It is an XL level made for the #levelution movement and uses just under 32,000 objects.",
+      "source": "Geometry Dash Wiki",
+      "url": "https://geometrydash.wiki.gg/wiki/The_Lost_Existence",
+      "auto": true
+    }
+  },
   "58811846": {
     "name": "Astral Divinity",
     "publisher": "Knobbelboy",
     "difficulty": "Extreme",
     "rating": 27.17,
-    "aredlPosition": 611,
+    "aredlPosition": 616,
     "levelId": 58811846,
     "description": "A god does not fear death. Update: Level optimized by GD Endy. Objects reduced by ~50%",
     "requirementPercent": 100,
