@@ -62,7 +62,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 83
+    "aredlPosition": 84
   },
   {
     "id": 58161496,
@@ -101,7 +101,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 192
+    "aredlPosition": 193
   },
   {
     "id": 55624478,
@@ -140,7 +140,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 239
+    "aredlPosition": 240
   },
   {
     "id": 42584142,
@@ -180,7 +180,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 268
+    "aredlPosition": 269
   },
   {
     "id": 79997992,
@@ -219,7 +219,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 271
+    "aredlPosition": 272
   },
   {
     "id": 68668045,
@@ -297,7 +297,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 321
+    "aredlPosition": 322
   },
   {
     "id": 68688849,
@@ -336,7 +336,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 401
+    "aredlPosition": 402
   },
   {
     "id": 26681070,
@@ -375,7 +375,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 402
+    "aredlPosition": 403
   },
   {
     "id": 28220417,
@@ -414,7 +414,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 409
+    "aredlPosition": 410
   },
   {
     "id": 27122654,
@@ -453,7 +453,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 551
+    "aredlPosition": 553
   },
   {
     "id": 72082021,
@@ -492,7 +492,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 579
+    "aredlPosition": 581
   },
   {
     "id": 38235367,
@@ -525,7 +525,7 @@ window.DEMONS = [
       "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon"
     },
-    "aredlPosition": 589
+    "aredlPosition": 591
   },
   {
     "id": 27580467,
@@ -564,7 +564,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 652
+    "aredlPosition": 654
   },
   {
     "id": 33387622,
@@ -603,7 +603,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 682
+    "aredlPosition": 684
   },
   {
     "id": 26133601,
@@ -641,7 +641,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 729
+    "aredlPosition": 731
   },
   {
     "id": 35448603,
@@ -680,7 +680,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 787
+    "aredlPosition": 790
   },
   {
     "id": 59933468,
@@ -718,7 +718,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 833
+    "aredlPosition": 836
   },
   {
     "id": 10565740,
@@ -797,7 +797,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 885
+    "aredlPosition": 887
   },
   {
     "id": 48175126,
@@ -836,7 +836,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 890
+    "aredlPosition": 892
   },
   {
     "id": 89976481,
@@ -874,7 +874,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1172
+    "aredlPosition": 1177
   },
   {
     "id": 24301797,
@@ -912,7 +912,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1263
+    "aredlPosition": 1268
   },
   {
     "id": 30219145,
@@ -951,7 +951,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1442
+    "aredlPosition": 1447
   },
   {
     "id": 71728635,
@@ -989,7 +989,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1488
+    "aredlPosition": 1494
   },
   {
     "id": 69010770,
@@ -1028,7 +1028,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1507
+    "aredlPosition": 1513
   },
   {
     "id": 81257586,
@@ -1067,7 +1067,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1538
+    "aredlPosition": 1545
   },
   {
     "id": 3979721,
@@ -1119,7 +1119,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1563
+    "aredlPosition": 1571
   },
   {
     "id": 119259720,
@@ -1157,7 +1157,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1627
+    "aredlPosition": 1636
   },
   {
     "id": 81148582,
@@ -1203,7 +1203,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1658
+    "aredlPosition": 1667
   },
   {
     "id": 61079355,
@@ -1248,7 +1248,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1660
+    "aredlPosition": 1669
   },
   {
     "id": 114933189,
@@ -1292,7 +1292,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1662
+    "aredlPosition": 1671
   },
   {
     "id": 72211008,
@@ -1324,7 +1324,7 @@ window.DEMONS = [
       "gameVersion": "2.1",
       "inGameDifficulty": "Insane Demon"
     },
-    "aredlPosition": 1625
+    "aredlPosition": 1634
   },
   {
     "id": 80575901,
@@ -1363,7 +1363,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1675
+    "aredlPosition": 1686
   },
   {
     "id": 81043147,
@@ -2065,8 +2065,8 @@ window.DEMONS = [
       "Toma36"
     ],
     "verifier": "Nigel",
-    "videoUrl": "https://www.youtube.com/watch?v=dAVqGN9WKDU",
-    "thumbnailUrl": "https://i.ytimg.com/vi/dAVqGN9WKDU/maxresdefault.jpg",
+    "videoUrl": "https://www.youtube.com/watch?v=ublNIp956wI",
+    "thumbnailUrl": "https://i.ytimg.com/vi/ublNIp956wI/maxresdefault.jpg",
     "levelId": 72240540,
     "description": "[?] An absolute joke remake of Sonic Wave [?][#] With different gameplay & theme [#][?] Mama Mia [?][#][#]",
     "requirementPercent": 100,

@@ -177,7 +177,7 @@ window.SITE = {
   // Extremes on the AREDL are ordered and scored by it (DL.demonRating), so the
   // list follows AREDL placement; everything else uses its own GDDL rating.
   // Two insanes a head mod swapped (Insane swaps, above) trade those values.
-  aredlFit: { a: 43.2071, b: -1.218278, exponent: 0.4, points: 1670, r2: 0.9734, fitted: "2026-12-17" },
+  aredlFit: { a: 43.5413, b: -1.326693, exponent: 0.39, points: 1682, r2: 0.9733, fitted: "2026-12-21" },
   // SCORING - a 100% is worth topScore * base ^ (rating - topRating), where
   // rating is DL.demonRating (an extreme's AREDL placement through aredlFit,
   // otherwise the gdladder difficulty rating) and topRating the highest
