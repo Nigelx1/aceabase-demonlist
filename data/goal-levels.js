@@ -23,10 +23,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=X8-qbbo9Ucw",
     "gd": {
-      "length": "Long",
       "objects": 15214,
-      "gameVersion": "2.0",
       "inGameDifficulty": "Extreme Demon",
+      "length": "Long",
+      "gameVersion": "2.0",
       "stars": 10,
       "song": {
         "id": "467339",
@@ -61,10 +61,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=shOO9UfDvfs",
     "gd": {
-      "length": "Long",
       "objects": 24746,
-      "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon",
+      "length": "Long",
+      "gameVersion": "2.1",
       "stars": 10,
       "song": {
         "id": "467339",
@@ -99,10 +99,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=X-Okj4-o-do",
     "gd": {
-      "length": "Medium",
       "objects": 20250,
-      "gameVersion": "2.0",
       "inGameDifficulty": "Extreme Demon",
+      "length": "Medium",
+      "gameVersion": "2.0",
       "stars": 10,
       "song": {
         "id": "360804",
@@ -136,10 +136,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=VnRtCK6C50A",
     "gd": {
-      "length": "Long",
       "objects": 16107,
-      "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon",
+      "length": "Long",
+      "gameVersion": "2.1",
       "stars": 10,
       "song": {
         "id": "467339",
@@ -174,10 +174,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=2ZtYignaojk",
     "gd": {
-      "length": "XL",
       "objects": 23157,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
+      "length": "XL",
+      "gameVersion": "2.2",
       "stars": 10,
       "song": {
         "id": "574484",
@@ -211,10 +211,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=zmKI2rqyQyU",
     "gd": {
-      "length": "XL",
       "objects": 65535,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
+      "length": "XL",
+      "gameVersion": "2.2",
       "stars": 10,
       "song": {
         "id": "63082",
@@ -247,10 +247,10 @@ window.GOAL_LEVELS = {
     "description": "THE GATES HAVE OPENED ONCE AGAIN.",
     "requirementPercent": 100,
     "gd": {
-      "length": "Long",
       "objects": 65535,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
+      "length": "Long",
+      "gameVersion": "2.2",
       "stars": 10,
       "song": {
         "id": "945695",
@@ -275,10 +275,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=CAhcmYJ-qfU",
     "gd": {
-      "length": "Long",
       "objects": 65535,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
+      "length": "Long",
+      "gameVersion": "2.2",
       "stars": 10,
       "song": {
         "id": "690885",
@@ -312,10 +312,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=7Kxm2eOPg5I",
     "gd": {
-      "length": "Long",
       "objects": 21269,
-      "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon",
+      "length": "Long",
+      "gameVersion": "2.1",
       "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/7Kxm2eOPg5I/maxresdefault.jpg",
@@ -344,10 +344,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=xmchFBTzwds",
     "gd": {
-      "length": "XL",
       "objects": 65535,
-      "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon",
+      "length": "XL",
+      "gameVersion": "2.1",
       "stars": 10,
       "song": {
         "id": "467339",
@@ -382,10 +382,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=b6IzIxe3fbY",
     "gd": {
-      "length": "XL",
       "objects": 31501,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
+      "length": "XL",
+      "gameVersion": "2.2",
       "stars": 10,
       "song": {
         "id": "669275",
@@ -420,10 +420,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=fBk2qoAL7dw",
     "gd": {
-      "length": "Long",
       "objects": 65535,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
+      "length": "Long",
+      "gameVersion": "2.2",
       "stars": 10,
       "song": {
         "id": "732596",
@@ -457,10 +457,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=Fuxe0O10s-E",
     "gd": {
-      "length": "XL",
       "objects": 17568,
-      "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon",
+      "length": "XL",
+      "gameVersion": "2.1",
       "stars": 10,
       "song": {
         "id": "895761",
@@ -493,10 +493,10 @@ window.GOAL_LEVELS = {
     "description": "i give up",
     "requirementPercent": 100,
     "gd": {
+      "inGameDifficulty": "Insane",
       "length": "Short",
       "objects": 10900,
       "gameVersion": "2.1",
-      "inGameDifficulty": "Insane",
       "stars": 0,
       "song": {
         "id": "818027",
@@ -521,10 +521,10 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=sVjC-qvuSTc",
     "gd": {
-      "length": "Long",
       "objects": 39561,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
+      "length": "Long",
+      "gameVersion": "2.2",
       "stars": 10,
       "song": {
         "id": "1004589",
@@ -557,10 +557,10 @@ window.GOAL_LEVELS = {
     "description": "Dedicated to xEl3cTr0",
     "requirementPercent": 100,
     "gd": {
-      "length": "Medium",
       "objects": 65535,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
+      "length": "Medium",
+      "gameVersion": "2.2",
       "stars": 10,
       "song": {
         "id": "1147187",
@@ -584,9 +584,9 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=7j1JSTXHbrY",
     "gd": {
+      "inGameDifficulty": "Insane",
       "length": "XL",
       "gameVersion": "2.2",
-      "inGameDifficulty": "Insane",
       "stars": 0,
       "song": {
         "id": "1233480",
