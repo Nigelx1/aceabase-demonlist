@@ -108,7 +108,7 @@ window.DEMONS = [
     "position": 3,
     "name": "Ragnarok",
     "difficulty": "Extreme",
-    "rating": 32.53,
+    "rating": 32.56,
     "publisher": "Knobbelboy",
     "creators": [
       "Knobbelboy"
@@ -187,7 +187,7 @@ window.DEMONS = [
     "position": 5,
     "name": "Shardscapes",
     "difficulty": "Extreme",
-    "rating": 32.78,
+    "rating": 32.79,
     "publisher": "ItzKiba",
     "creators": [
       "ItzKiba"
@@ -382,7 +382,7 @@ window.DEMONS = [
     "position": 10,
     "name": "Yatagarasu ",
     "difficulty": "Extreme",
-    "rating": 29.94,
+    "rating": 29.95,
     "publisher": "TrusTa",
     "creators": [
       "TrusTa"
@@ -499,7 +499,7 @@ window.DEMONS = [
     "position": 13,
     "name": "Quantum Processing",
     "difficulty": "Extreme",
-    "rating": 27.02,
+    "rating": 27.01,
     "publisher": "Riot",
     "creators": [
       "Riot"
@@ -647,7 +647,7 @@ window.DEMONS = [
     "position": 17,
     "name": "Athanatos",
     "difficulty": "Extreme",
-    "rating": 25.86,
+    "rating": 25.87,
     "publisher": "IIExenityII",
     "creators": [
       "IIExenityII"
@@ -762,7 +762,7 @@ window.DEMONS = [
     "position": 20,
     "name": "Bloodbath",
     "difficulty": "Extreme",
-    "rating": 23.97,
+    "rating": 23.98,
     "publisher": "Riot",
     "creators": [
       "Riot"
@@ -918,7 +918,7 @@ window.DEMONS = [
     "position": 23,
     "name": "Falling Up",
     "difficulty": "Extreme",
-    "rating": 21.84,
+    "rating": 21.85,
     "publisher": "KrmaL",
     "creators": [
       "KrmaL"
@@ -949,7 +949,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1270
+    "aredlPosition": 1269
   },
   {
     "id": 30219145,
@@ -995,7 +995,7 @@ window.DEMONS = [
     "position": 25,
     "name": "Helios",
     "difficulty": "Extreme",
-    "rating": 21.13,
+    "rating": 21.12,
     "publisher": "Canonlaw",
     "creators": [
       "Canonlaw"
@@ -1033,7 +1033,7 @@ window.DEMONS = [
     "position": 26,
     "name": "Dark Odyssey",
     "difficulty": "Extreme",
-    "rating": 21.01,
+    "rating": 21.02,
     "publisher": "JonathanGD",
     "creators": [
       "JonathanGD"
@@ -1201,7 +1201,7 @@ window.DEMONS = [
     "position": 30,
     "name": "Sweater Weather",
     "difficulty": "Extreme",
-    "rating": 20.4,
+    "rating": 20.41,
     "publisher": "VelYT",
     "creators": [
       "VelYT"
@@ -1368,7 +1368,7 @@ window.DEMONS = [
     "position": 34,
     "name": "in canon",
     "difficulty": "Insane",
-    "rating": 20.05,
+    "rating": 20.06,
     "publisher": "cordeaux",
     "creators": [
       "cordeaux"
@@ -1407,7 +1407,7 @@ window.DEMONS = [
     "position": 35,
     "name": "Auroral Bloom",
     "difficulty": "Insane",
-    "rating": 19.1,
+    "rating": 19.11,
     "publisher": "Loltad",
     "creators": [
       "Loltad"
@@ -1747,7 +1747,7 @@ window.DEMONS = [
     "position": 43,
     "name": "Invisible Deadlocked",
     "difficulty": "Insane",
-    "rating": 18.63,
+    "rating": 18.64,
     "publisher": "KrmaL",
     "creators": [
       "KrmaL"
@@ -1857,7 +1857,7 @@ window.DEMONS = [
     "position": 46,
     "name": "Dark Travel",
     "difficulty": "Insane",
-    "rating": 16.94,
+    "rating": 16.93,
     "publisher": "JonathanGD",
     "creators": [
       "JonathanGD"
@@ -2096,7 +2096,7 @@ window.DEMONS = [
     "position": 52,
     "name": "Super Mario Wave",
     "difficulty": "Insane",
-    "rating": 16.22,
+    "rating": 16.21,
     "publisher": "Toma36",
     "creators": [
       "Toma36"
@@ -2190,7 +2190,7 @@ window.DEMONS = [
     "position": 54,
     "name": "Death Note",
     "difficulty": "Insane",
-    "rating": 15.92,
+    "rating": 15.91,
     "publisher": "Ruf",
     "creators": [
       "Ruf"
@@ -2370,7 +2370,7 @@ window.DEMONS = [
     "position": 58,
     "name": "Inane Demon",
     "difficulty": "Insane",
-    "rating": 15.29,
+    "rating": 15.28,
     "publisher": "KiwiPenguin",
     "creators": [
       "KiwiPenguin"
