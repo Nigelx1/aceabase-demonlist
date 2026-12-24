@@ -35,6 +35,13 @@ window.CHANGELOG = [
     "items": [
       {
         "kind": "add",
+        "demon": "rauchkammer",
+        "demonId": 146399247,
+        "at": 33,
+        "text": "Dihmaster500's clear"
+      },
+      {
+        "kind": "add",
         "demon": "Astral Divinity",
         "demonId": 58811846,
         "at": 14,

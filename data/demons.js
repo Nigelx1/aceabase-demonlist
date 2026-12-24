@@ -1332,8 +1332,44 @@ window.DEMONS = [
     "aredlPosition": 1673
   },
   {
-    "id": 72211008,
+    "id": 146399247,
     "position": 33,
+    "name": "rauchkammer",
+    "difficulty": "Extreme",
+    "rating": 19.92,
+    "publisher": "Devilmine",
+    "creators": [
+      "Devilmine"
+    ],
+    "verifier": "Dihmaster500",
+    "videoUrl": "https://www.youtube.com/watch?v=-ge89eZ9_5M",
+    "thumbnailUrl": "https://i.ytimg.com/vi/-ge89eZ9_5M/maxresdefault.jpg",
+    "levelId": 146399247,
+    "description": "Level made with 3 random generated colors (i allowed hue shifts cuz holy cooked)",
+    "requirementPercent": 100,
+    "records": [
+      {
+        "player": "Dihmaster500",
+        "progress": 100,
+        "nationality": "US",
+        "subdivision": null
+      }
+    ],
+    "gd": {
+      "length": "Medium",
+      "inGameDifficulty": "Extreme Demon",
+      "song": {
+        "id": "433359",
+        "name": "-Killstealer-",
+        "artist": ""
+      },
+      "songOfficial": false
+    },
+    "aredlPosition": 1676
+  },
+  {
+    "id": 72211008,
+    "position": 34,
     "name": "Dragonlocked",
     "difficulty": "Insane",
     "rating": 20.16,
@@ -1365,7 +1401,7 @@ window.DEMONS = [
   },
   {
     "id": 80575901,
-    "position": 34,
+    "position": 35,
     "name": "in canon",
     "difficulty": "Insane",
     "rating": 20.06,
@@ -1404,7 +1440,7 @@ window.DEMONS = [
   },
   {
     "id": 81043147,
-    "position": 35,
+    "position": 36,
     "name": "Auroral Bloom",
     "difficulty": "Insane",
     "rating": 19.11,
@@ -1442,7 +1478,7 @@ window.DEMONS = [
   },
   {
     "id": 73725400,
-    "position": 36,
+    "position": 37,
     "name": "CraZy III",
     "difficulty": "Insane",
     "rating": 19.08,
@@ -1481,7 +1517,7 @@ window.DEMONS = [
   },
   {
     "id": 139861912,
-    "position": 37,
+    "position": 38,
     "name": "HelioPOSSIBLE",
     "difficulty": "Insane",
     "rating": 17.41,
@@ -1521,7 +1557,7 @@ window.DEMONS = [
   },
   {
     "id": 95383256,
-    "position": 38,
+    "position": 39,
     "name": "Gensouteki",
     "difficulty": "Insane",
     "rating": 18.28,
@@ -1559,7 +1595,7 @@ window.DEMONS = [
   },
   {
     "id": 61137742,
-    "position": 39,
+    "position": 40,
     "name": "Leyak",
     "difficulty": "Insane",
     "rating": 18.14,
@@ -1597,7 +1633,7 @@ window.DEMONS = [
   },
   {
     "id": 59626284,
-    "position": 40,
+    "position": 41,
     "name": "Future Funk II",
     "difficulty": "Insane",
     "rating": 17.85,
@@ -1634,7 +1670,7 @@ window.DEMONS = [
   },
   {
     "id": 37259527,
-    "position": 41,
+    "position": 42,
     "name": "BuTiTi II",
     "difficulty": "Insane",
     "rating": 17.79,
@@ -1691,7 +1727,7 @@ window.DEMONS = [
   },
   {
     "id": 5155022,
-    "position": 42,
+    "position": 43,
     "name": "Acropolis",
     "difficulty": "Insane",
     "rating": 17.2,
@@ -1744,7 +1780,7 @@ window.DEMONS = [
   },
   {
     "id": 14145098,
-    "position": 43,
+    "position": 44,
     "name": "Invisible Deadlocked",
     "difficulty": "Insane",
     "rating": 18.64,
@@ -1777,7 +1813,7 @@ window.DEMONS = [
   },
   {
     "id": 9145341,
-    "position": 44,
+    "position": 45,
     "name": "8o",
     "difficulty": "Insane",
     "rating": 16.91,
@@ -1816,7 +1852,7 @@ window.DEMONS = [
   },
   {
     "id": 63593437,
-    "position": 45,
+    "position": 46,
     "name": "alika",
     "difficulty": "Insane",
     "rating": 17.05,
@@ -1854,7 +1890,7 @@ window.DEMONS = [
   },
   {
     "id": 32885972,
-    "position": 46,
+    "position": 47,
     "name": "Dark Travel",
     "difficulty": "Insane",
     "rating": 16.93,
@@ -1893,7 +1929,7 @@ window.DEMONS = [
   },
   {
     "id": 82824219,
-    "position": 47,
+    "position": 48,
     "name": "MikuMikuMikuMiku",
     "difficulty": "Insane",
     "rating": 17.12,
@@ -1932,7 +1968,7 @@ window.DEMONS = [
   },
   {
     "id": 75078198,
-    "position": 48,
+    "position": 49,
     "name": "Heritage",
     "difficulty": "Insane",
     "rating": 16.67,
@@ -1971,7 +2007,7 @@ window.DEMONS = [
   },
   {
     "id": 59858021,
-    "position": 49,
+    "position": 50,
     "name": "Dream Travel",
     "difficulty": "Insane",
     "rating": 16.79,
@@ -2009,7 +2045,7 @@ window.DEMONS = [
   },
   {
     "id": 4706930,
-    "position": 50,
+    "position": 51,
     "name": "Supersonic",
     "difficulty": "Insane",
     "rating": 16.88,
@@ -2055,7 +2091,7 @@ window.DEMONS = [
   },
   {
     "id": 60619762,
-    "position": 51,
+    "position": 52,
     "name": "Denouement",
     "difficulty": "Insane",
     "rating": 16.59,
@@ -2093,7 +2129,7 @@ window.DEMONS = [
   },
   {
     "id": 72240540,
-    "position": 52,
+    "position": 53,
     "name": "Super Mario Wave",
     "difficulty": "Insane",
     "rating": 16.21,
@@ -2137,7 +2173,7 @@ window.DEMONS = [
   },
   {
     "id": 7054561,
-    "position": 53,
+    "position": 54,
     "name": "Poltergeist",
     "difficulty": "Insane",
     "rating": 15.96,
@@ -2187,7 +2223,7 @@ window.DEMONS = [
   },
   {
     "id": 5232805,
-    "position": 54,
+    "position": 55,
     "name": "Death Note",
     "difficulty": "Insane",
     "rating": 15.91,
@@ -2226,7 +2262,7 @@ window.DEMONS = [
   },
   {
     "id": 4957691,
-    "position": 55,
+    "position": 56,
     "name": "Windy Landscape",
     "difficulty": "Insane",
     "rating": 15.78,
@@ -2271,7 +2307,7 @@ window.DEMONS = [
   },
   {
     "id": 56568010,
-    "position": 56,
+    "position": 57,
     "name": "Magma Bound",
     "difficulty": "Insane",
     "rating": 15.78,
@@ -2322,7 +2358,7 @@ window.DEMONS = [
   },
   {
     "id": 47620786,
-    "position": 57,
+    "position": 58,
     "name": "CraZy II",
     "difficulty": "Insane",
     "rating": 15.3,
@@ -2367,7 +2403,7 @@ window.DEMONS = [
   },
   {
     "id": 89743050,
-    "position": 58,
+    "position": 59,
     "name": "Inane Demon",
     "difficulty": "Insane",
     "rating": 15.28,
@@ -2411,7 +2447,7 @@ window.DEMONS = [
   },
   {
     "id": 4545425,
-    "position": 59,
+    "position": 60,
     "name": "Stalemate",
     "difficulty": "Insane",
     "rating": 15.21,
@@ -2456,7 +2492,7 @@ window.DEMONS = [
   },
   {
     "id": 43945511,
-    "position": 60,
+    "position": 61,
     "name": "Game Time",
     "difficulty": "Insane",
     "rating": 15.07,
