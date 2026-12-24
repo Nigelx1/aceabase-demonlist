@@ -23,6 +23,7 @@
 import { json, jsonError, missingEnv, notSetUp } from "../_lib/http.js";
 import { currentEditor } from "../_lib/session.js";
 import { Refuse, checkLevel } from "../_lib/contract.js";
+import { fromGddl } from "../_lib/gddl.js";
 import { HISTORY, fromHistory } from "../_lib/gdhistory.js";
 import * as robtop from "../_lib/robtop.js";
 import SITE from "../site.json";
@@ -79,7 +80,7 @@ export async function onRequestGet({ request, env }) {
     robtop.ask(id),
     listedPositions(request, env),
   ]);
-  const gl = glRaw && glRaw.ID ? glRaw : {};
+  const glLevel = fromGddl(glRaw), gl = glLevel && glLevel.ID ? glLevel : {};
   // gb: the in-game facts in gdbrowser's keys - RobTop's servers' (-1: no such
   // level; null: they can't say), else gdbrowser's, else GDHistory's
   const rt = robtop.parse(id, answer);

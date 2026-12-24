@@ -131,7 +131,7 @@ def load_swaps():
 
 
 def fetch_level(lid, allowed):
-    gl = curl_json(f"https://gdladder.com/api/levels/{lid}")
+    gl = gdlevel().gddl(curl_json(f"https://gdladder.com/api/levels/{lid}"))
     gl = gl if isinstance(gl, dict) and gl.get("ID") else {}
     # a level typed by hand on the mod page: gdbrowser says -1, the edit's answer stands in
     gb = gd_servers(lid) if gdlevel().is_manual(lid) else curl_json(f"https://gdbrowser.com/api/level/{lid}")
@@ -302,7 +302,7 @@ def main():
         for d in demons:
             gl = None
             for attempt in range(3):
-                gl = curl_json(f"https://gdladder.com/api/levels/{d['levelId']}")
+                gl = gdlevel().gddl(curl_json(f"https://gdladder.com/api/levels/{d['levelId']}"))
                 if isinstance(gl, dict) and gl.get("ID"):
                     break
                 time.sleep(5)
@@ -353,8 +353,10 @@ def main():
             continue
         uid = trailing_id(info["gdladder"])
         prof = curl_json(f"https://gdladder.com/api/user/{uid}") or {}
-        if not info.get("nationality") and prof.get("CountryCode"):
-            info["nationality"] = prof["CountryCode"]
+        # (countryCode, name, id, progress: gdladder's names since December 2026)
+        country = prof.get("countryCode") or prof.get("CountryCode")
+        if not info.get("nationality") and country:
+            info["nationality"] = country
         base = f"https://gdladder.com/api/user/{uid}/submissions"
         ok = next(((n, p) for n in (100, 50, 25, 10) for p in (0, 1)
                    if isinstance((curl_json(f"{base}?limit={n}&page={p}") or {}).get("submissions"), list)), None)
@@ -366,20 +368,22 @@ def main():
         while page < 1000 and misses < 2 and (total is None or len(seen) < total):
             res = curl_json(f"{base}?limit={limit}&page={page}") or {}
             total = res.get("total", total or 0)
-            new = [s for s in res.get("submissions") or [] if s.get("ID") not in seen]
+            got = {s.get("id") or s.get("ID"): s for s in res.get("submissions") or []}
+            new = {k: s for k, s in got.items() if k not in seen}
             misses = 0 if new else misses + 1
-            seen.update({s["ID"]: s for s in new})
+            seen.update(new)
             page += 1
         took = 0
         for s in seen.values():
-            sm = (s.get("Level") or {}).get("Meta") or {}
-            if (s.get("Progress") or 0) < 100 or sm.get("Length") == 6:
+            level = gdlevel().gddl(s.get("Level")) or {}
+            sm = level.get("Meta") or {}
+            if (s.get("progress") or s.get("Progress") or 0) < 100 or sm.get("Length") == 6:
                 continue
             if allowed and sm.get("Difficulty") not in allowed:
                 continue
-            wanted.append((name, int(s["Level"]["ID"]), 100))
+            wanted.append((name, int(level["ID"]), 100))
             took += 1
-        print(f"gdladder {uid} ({prof.get('Name')}, {info.get('nationality')}): {len(seen)}/{total} submissions read, {took} imported")
+        print(f"gdladder {uid} ({prof.get('name') or prof.get('Name')}, {info.get('nationality')}): {len(seen)}/{total} submissions read, {took} imported")
 
     def nat(player):
         info = players.get(player) or {}

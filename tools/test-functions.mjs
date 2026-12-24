@@ -975,6 +975,14 @@ print(json.dumps([m.MAX_ANSWER, out]))
   check("status: GitHub 401 -> 502", r.status === 502 && (await r.json()).error.includes("GITHUB_TOKEN"));
 }
 
+// gdladder's answer about a level since December 2026 (_lib/gddl.js, tools/gdlevel.py's gddl)
+const GDDL_NEW = {
+  id: "019ad156-3840-78e2-acb4-07fd5d513940", levelId: 58811846, mode: "solo", rating: 27.14516129032258, defaultRating: null, enjoyment: 6.328125, ratingCount: 63,
+  Meta: { id: 58811846, name: "Astral Divinity", description: "A god does not fear death.", length: "long", isTwoPlayer: false, difficulty: "extreme", rarity: "epic", songId: 732596,
+    showcase: "Wt76QZqF-os", objects: 147425, Song: { id: 732596, name: "Crystal Corruption", author: "liaquo", size: "13.13MB" }, Publisher: { name: "Knobbelboy" } },
+  AREDLPosition: 617,
+};
+
 // --- GET /api/level -----------------------------------------------------------------------------
 
 {
@@ -1116,6 +1124,25 @@ print(json.dumps([m.MAX_ANSWER, out]))
   body = await r.json();
   check("level: ...and gdladder too", r.status === 502
     && body.error === "gdladder and gdbrowser didn't answer, nor did the Geometry Dash servers or GDHistory - try again in a minute", JSON.stringify(body));
+  // gdladder renamed everything in its answers in December 2026 (_lib/gddl.js), and RobTop's
+  // servers turn Cloudflare's network away now: for a rated level those new names are all there is
+  const onlyGddl = (id, answer, status) => stubFetch([["GET", GL + id, () => jsonResp(answer, status)], ["GET", GB, challenge],
+    robtopRoute(() => new Response(CHALLENGE_PAGE, { status: 403 })), ["GET", HIST, () => jsonResp({ success: false }, 404)]]);
+  const astralAt = JSON.parse(demonsSrc.slice(demonsSrc.indexOf("window.DEMONS =") + "window.DEMONS =".length).trim().replace(/;\s*$/, ""))
+    .find((d) => Number(d.levelId) === 58811846);
+  onlyGddl("58811846", GDDL_NEW);
+  r = await api.level.onRequestGet(ctx(req("/api/level?level=58811846", cookie)));
+  body = await r.json();
+  check("level: gdladder's new names, every other source turning the site away", r.status === 200 && eq(body, {
+    id: 58811846, name: "Astral Divinity", creator: "Knobbelboy", difficulty: "Extreme Demon", tier: "Extreme", rating: 27.15, stars: null, platformer: false,
+    onList: !!astralAt, position: astralAt ? astralAt.position : null,
+  }), JSON.stringify(body));
+  onlyGddl("96676213", { ...GDDL_NEW, levelId: 96676213, rating: null, Meta: { ...GDDL_NEW.Meta, name: "Maze", difficulty: "insane", length: "platformer" } });
+  body = await (await api.level.onRequestGet(ctx(req("/api/level?level=96676213", cookie)))).json();
+  check("level: ...a platformer in the new names", body.name === "Maze" && body.platformer === true && body.tier === "Insane" && body.rating === null, JSON.stringify(body));
+  onlyGddl("99999999", { message: "Level not found.", error: "Not Found", statusCode: 404 }, 404);
+  r = await api.level.onRequestGet(ctx(req("/api/level?level=99999999", cookie)));
+  check("level: ...and a level gdladder doesn't have", r.status === 502 && (await r.json()).error.startsWith("gdladder doesn't know level 99999999"));
   stubFetch([["GET", GL + "86084399", () => jsonResp(limboGl)], ["GET", GB, challenge], robtopRoute(() => RT.limbo)]);
   body = await (await api.level.onRequestGet(ctx(req("/api/level?level=86084399", cookie)))).json();
   check("level: a rated level - gdladder's rating, RobTop's stars and face", body.name === "LIMBO" && body.stars === 10
@@ -1232,6 +1259,42 @@ print(json.dumps([g.from_history(i, d) for i, d in json.load(sys.stdin)]))
     && js[3] === null && js[4].difficulty === "Extreme Demon" && js[5].difficulty === "Hard Demon" && js[6].difficulty === "Auto"
     && js[7].platformer === true && js[7].length === "Plat." && !("stars" in js[8]) && !("length" in js[8])
     && js[8].difficulty === "Harder" && js[9] === null && js[10] === null, JSON.stringify(js));
+}
+
+// --- the Function's reading of gdladder's answers agrees with tools/gdlevel.py's ----------------
+
+{
+  const { fromGddl } = await fn("_lib/gddl.js");
+  const old = { ID: 86084399, Rating: 36.88, Showcase: "abc", Meta: { Name: "LIMBO", Length: 5, Difficulty: "Extreme", Publisher: { name: "MindCap" } } };
+  const M = GDDL_NEW.Meta;
+  const CASES = [
+    GDDL_NEW, old, null, {}, { message: "Level not found.", statusCode: 404 }, { levelId: 5 }, { levelId: 5, Meta: null, rating: 0 }, { levelId: 5, Meta: [] },
+    { ...GDDL_NEW, Meta: { ...M, length: "constructor", difficulty: "", showcase: "" } }, { ...GDDL_NEW, Meta: { ...M, length: 6, difficulty: 3 } },
+    { ...GDDL_NEW, rating: null, Meta: { ...M, length: "platformer", difficulty: "insane", Song: null, Publisher: null, showcase: null } }, { levelId: 0, Meta: M },
+  ];
+  const js = CASES.map((a) => fromGddl(a));
+  check("gddl: the new names read as the old ones", eq(js[0], {
+    ID: 58811846, Rating: 27.14516129032258, Showcase: "Wt76QZqF-os", Meta: { Name: "Astral Divinity", Description: "A god does not fear death.", Difficulty: "Extreme",
+      Length: 4, objects: 147425, Song: { ID: 732596, Name: "Crystal Corruption" }, Publisher: { name: "Knobbelboy" } },
+  }) && js[1] === old && js[10].Meta.Length === 6 && js[10].Meta.Difficulty === "Insane" && js[8].Meta.Length === null && js[8].Meta.Difficulty === null, JSON.stringify(js));
+  const PYL = `
+import importlib.util, json, os, sys
+sys.dont_write_bytecode = True
+spec = importlib.util.spec_from_file_location("gdlevel", os.path.join(sys.argv[1], "tools", "gdlevel.py"))
+g = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(g)
+print(json.dumps([g.gddl(a) for a in json.load(sys.stdin)]))
+`;
+  const ps = spawnSync("python", ["-c", PYL, ROOT], { input: JSON.stringify(CASES), encoding: "utf8", env: { ...process.env, PYTHONUTF8: "1" } });
+  let py = null;
+  try { py = JSON.parse(ps.stdout); } catch { /* below */ }
+  if (!py) {
+    if (ps.error || /not found|not recognized/i.test(ps.stderr || "")) console.log("(python not available - skipping the gdladder cross-check)");
+    else check("gddl (py): the cross-check ran", false, (ps.stdout + ps.stderr).slice(-600));
+  } else {
+    const differ = js.map((x, i) => (eq(x, py[i]) ? null : { case: i + 1, js: x, py: py[i] })).filter(Boolean);
+    check(`gddl: the Function and gdlevel.py read ${CASES.length} answers the same way`, !differ.length, JSON.stringify(differ[0] || ""));
+  }
 }
 
 // --- the Function's reading of RobTop's answers agrees with tools/gdlevel.py's -------------------
@@ -3204,10 +3267,13 @@ def scenarios():
                 + [{"level_id": int(k), "position": v["aredlPosition"]} for k, v in st["GOAL_LEVELS"].items()
                    if isinstance(v.get("aredlPosition"), int)])
 
-    def refresh(drift=None, aredl_moves=None):
+    REAL_FIT = ro.fit_curve
+
+    def refresh(drift=None, aredl_moves=None, now=False):
         """refresh-order.py's main(): the AREDL, its fit and the GDDL ratings as stored, but for
         drift {levelId: new rating} and aredl_moves {levelId: new AREDL placement}. (before,
-        after, its output, check()'s problem)"""
+        after, its output, check()'s problem). now: gdladder answers in its names since
+        December 2026, and the AREDL has none of its ratings (the real fit_curve looks)."""
         st = state()
         fit, aredl = dict(st["SITE"]["aredlFit"]), placements(st)
         if aredl_moves:
@@ -3220,8 +3286,8 @@ def scenarios():
             if url == ro.AREDL:
                 return aredl
             lid = int(url.rstrip("/").rsplit("/", 1)[1])
-            return {"ID": lid, "Rating": ratings.get(lid)}
-        ro.curl_json, ro.fit_curve, ro.time = fake, (lambda levels: dict(fit)), NoSleep
+            return {"levelId": lid, "rating": ratings.get(lid), "Meta": {}} if now else {"ID": lid, "Rating": ratings.get(lid)}
+        ro.curl_json, ro.fit_curve, ro.time = fake, (REAL_FIT if now else lambda levels: dict(fit)), NoSleep
         said = capture(ro.main, ["refresh-order.py"])
         return st, state(), said, checked()
 
@@ -3248,6 +3314,35 @@ def scenarios():
     before, after, said, why = refresh()
     ok("swaps (refresh-order): nothing drifted - no moves, the swap stays, check() passes", why is None and not moves(before, after)
        and ids(after) == ids(before) and pair_kept(after) and "replay check: OK" in said, why or said[-400:])
+    last = max(st1["DEMONS"], key=lambda d: d["position"])  # its rating drifts down: nothing passes it
+    put(p1)
+    before, after, said, why = refresh({last["levelId"]: r2(base(last) - 0.5)}, now=True)
+    ok("refresh-order: no gdladder ratings in the AREDL - the curve stays as it was, gdladder's new names are read, check() passes",
+       why is None and "the curve stays" in said and "WARNING" not in said and after["SITE"]["aredlFit"] == before["SITE"]["aredlFit"]
+       and at(after, last["levelId"])["rating"] == r2(base(last) - 0.5) and "replay check: OK" in said, why or said[-500:])
+    ok("refresh-order: the curve is fitted again once most of the AREDL has them", REAL_FIT([{"position": i, "gddl_tier": 40 - i ** 0.5} for i in range(1, 60)]
+       + [{"position": 60, "gddl_tier": None}])["points"] == 59 and REAL_FIT([{"position": 1, "gddl_tier": 30}, {"position": 2}, {"position": 3}]) is None)
+    put(p1)
+
+    def imported(new):  # add-records.py reading a gdladder profile: one platformer, one run, one Insane and one Easy clear
+        L = lambda i, length, face: ({"levelId": i, "Meta": {"length": length, "difficulty": face}} if new else
+                                     {"ID": i, "Meta": {"Length": 6 if length == "platformer" else 4, "Difficulty": face.capitalize()}})
+        subs = [{("id" if new else "ID"): n, ("progress" if new else "Progress"): pr, "Level": L(n, ln, f)} for n, pr, ln, f in
+                ((900001, 100, "platformer", "insane"), (900002, 60, "long", "insane"), (900003, 100, "long", "insane"), (900004, 100, "long", "easy"))]
+        prof = {"name": "Tester", "countryCode": "CA"} if new else {"Name": "Tester", "CountryCode": "CA"}
+        ar.curl_json = lambda url: (None if url == ar.AREDL else {"total": 4, "submissions": subs if url.endswith("page=0") else []} if "/submissions" in url
+                                    else prof if "/api/user/" in url else None)
+        tried = []
+        ar.fetch_level = lambda lid, allowed: (tried.append(lid), (None, "(test) unknown"))[1]
+        spec = os.path.join(tmp, "spec.json")
+        with io.open(spec, "w", encoding="utf-8") as f:
+            json.dump({"players": {"Tester": {"gdladder": "https://gdladder.com/user/7"}}, "records": []}, f)
+        said = capture(ar.main, ["add-records.py", spec])
+        return "(Tester, CA): 4/4 submissions read" in said and 900003 in tried and 900001 not in tried and 900002 not in tried, said[-400:]
+    for new in (False, True):
+        good, said = imported(new)
+        ok("add-records: a gdladder profile " + ("in its new names" if new else "in its old names") + " - the clears, no platformer, no unfinished run", good, said)
+    put(p1)
     plain = not isinstance(hi.get("aredlPosition"), int) and not isinstance(lo.get("aredlPosition"), int)
     nxt = next(d for d in st1["DEMONS"] if d["position"] == p + 1)  # right below the swapped pair's top
     drift = r2(m.rating_value(nxt, site, st1["DEMONS"]) - 0.01)  # just under what's placed there
@@ -3803,6 +3898,9 @@ try:
        and not asked, f)
     m.curl, m.gd_servers = (lambda url, timeout=30: (0, "")), servers(lb)
     ok("level_facts: gdladder and gdbrowser silent, RobTop's servers answer", m.level_facts(86084399) == ("LIMBO", "Extreme Demon"))
+    ASTRAL = {"levelId": 58811846, "rating": 27.145, "Meta": {"name": "Astral Divinity", "difficulty": "extreme", "length": "long", "Publisher": {"name": "Knobbelboy"}}}
+    m.curl, m.gd_servers = (lambda url, timeout=30: (200, json.dumps(ASTRAL)) if "gdladder" in url else CHALLENGE), servers(None)
+    ok("level_facts: only gdladder answers, in its new names", m.level_facts(58811846) == ("Astral Divinity", "Extreme Demon"), m.level_facts(58811846))
 except Exception:
     import traceback
     ok("gdlevel: the harness ran", False, traceback.format_exc()[-400:])

@@ -85,9 +85,13 @@ def old_fit(cfg):
 
 
 def fit_curve(levels):
-    """Least-squares rating = a + b * position^e over the AREDL, best e by R^2."""
+    """Least-squares rating = a + b * position^e over the AREDL, best e by R^2. None when
+    the AREDL has a gdladder rating for less than half its levels: it copies them from
+    gdladder, and sent none at all after gdladder renamed its answers (December 2026)."""
     pts = [(x["position"], x["gddl_tier"]) for x in levels
            if isinstance(x.get("gddl_tier"), (int, float)) and x.get("position")]
+    if not pts or len(pts) * 2 < len(levels):
+        return None
     ys = [y for _, y in pts]
     my = sum(ys) / len(ys)
     st = sum((y - my) ** 2 for y in ys)
@@ -118,6 +122,14 @@ def value(d, fit):
 def load_swaps():
     """tools/swaps.py, the Insane swaps rule (loaded by its path, like tools/gdlevel.py)."""
     spec = importlib.util.spec_from_file_location("swaps", os.path.join(ROOT, "tools", "swaps.py"))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def gdlevel():
+    """tools/gdlevel.py, for reading gdladder's answers (loaded by its path)."""
+    spec = importlib.util.spec_from_file_location("gdlevel", os.path.join(ROOT, "tools", "gdlevel.py"))
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
@@ -226,8 +238,16 @@ def main():
         sys.exit("couldn't load the AREDL - nothing changed")
     fit = fit_curve(levels)
     aredl = {x["level_id"]: x["position"] for x in levels if x.get("level_id")}
-    print(f"AREDL: {len(levels)} levels; fit rating = {fit['a']} + {fit['b']} * position^{fit['exponent']}"
-          f" (R2 {fit['r2']}, {fit['points']} levels)")
+    new_fit = fit is not None
+    if new_fit:
+        print(f"AREDL: {len(levels)} levels; fit rating = {fit['a']} + {fit['b']} * position^{fit['exponent']}"
+              f" (R2 {fit['r2']}, {fit['points']} levels)")
+    else:
+        fit = old_fit(cfg)
+        if not fit:
+            sys.exit("the AREDL has no gdladder ratings right now, and there's no earlier curve to keep - nothing changed")
+        print(f"AREDL: {len(levels)} levels, but no gdladder ratings with them right now - the curve stays:"
+              f" rating = {fit['a']} + {fit['b']} * position^{fit['exponent']}")
 
     dhead, demons, dtail = split_array(read("demons.js"), "DEMONS")
     demons.sort(key=lambda d: d["position"])
@@ -236,9 +256,9 @@ def main():
     old_val = placed_values(demons, old_fit(cfg), swaps)
     old_pos = {d["id"]: d.get("aredlPosition") for d in demons}
 
-    drift = []
+    drift, gddl = [], gdlevel().gddl
     for d in demons:  # one request at a time: gdladder rate-limits
-        gl = curl_json(GDDL.format(d["levelId"]))
+        gl = gddl(curl_json(GDDL.format(d["levelId"])))
         r = gl.get("Rating") if isinstance(gl, dict) else None
         if isinstance(r, (int, float)):
             r = round(r, 2)
@@ -325,8 +345,10 @@ def main():
         return
 
     fit_line = (f'  aredlFit: {{ a: {fit["a"]}, b: {fit["b"]}, exponent: {fit["exponent"]}, points: {fit["points"]}, '
-                f'r2: {fit["r2"]}, fitted: "{day}" }},')
-    if had_fit:
+                f'r2: {fit["r2"]}, fitted: "{day}" }},') if new_fit else None
+    if not new_fit:
+        pass  # the curve stays the one config.js has, with the day it was fitted
+    elif had_fit:
         cfg = re.sub(r"  aredlFit: \{[^\n]*\},", lambda _: fit_line, cfg, count=1)
     else:
         nl = "\r\n" if "\r\n" in cfg else "\n"

@@ -22,7 +22,8 @@ answer there for that level instead of asking (any other level it asks as
 before).
 
 Used by add-records.py (fetch_level), build-goal-levels.py and apply-edit.py
-(gd_servers). No third-party modules, so it runs anywhere the tools run.
+(gd_servers). gddl() is for gdladder's answers: every tool that asks gdladder reads
+them through it. No third-party modules, so it runs anywhere the tools run.
 """
 
 import base64, io, json, os, subprocess, urllib.parse
@@ -35,6 +36,35 @@ MANUAL = "GDLEVEL_MANUAL"  # comma-separated ids typed by hand on the mod page (
 DIFFICULTY = {"0": "Unrated", "10": "Easy", "20": "Normal", "30": "Hard", "40": "Harder", "50": "Insane"}
 DEMONS = {"3": "Easy", "4": "Medium", "5": "Insane", "6": "Extreme"}  # anything else: Hard
 LENGTHS = ["Tiny", "Short", "Medium", "Long", "XL", "Plat."]
+GDDL_LENGTHS = {"tiny": 1, "short": 2, "medium": 3, "long": 4, "xl": 5, "platformer": 6}
+
+
+def gddl(raw):
+    """gdladder's answer about a level (/api/levels/<id>, or a submission's Level) under
+    the names the tools read: ID, Rating, Showcase, Meta.Name, Meta.Difficulty "Extreme",
+    Meta.Length 6 for a platformer. gdladder used those itself until December 2026; now it
+    says levelId, rating, Meta.name, "extreme", "platformer". An answer in the old names
+    comes back as it is, and so does anything that isn't a level (an error, None).
+    functions/_lib/gddl.js does the same; change both together."""
+    if not isinstance(raw, dict) or raw.get("ID") or not raw.get("levelId"):
+        return raw
+    sub = lambda d, k: d.get(k) if isinstance(d.get(k), dict) else {}
+    m = sub(raw, "Meta")
+    face, length = m.get("difficulty"), m.get("length")
+    return {
+        "ID": raw["levelId"],
+        "Rating": raw.get("rating"),
+        "Showcase": m.get("showcase") or None,
+        "Meta": {
+            "Name": m.get("name"),
+            "Description": m.get("description"),
+            "Difficulty": face[:1].upper() + face[1:] if isinstance(face, str) and face else None,
+            "Length": GDDL_LENGTHS.get(length) if isinstance(length, str) else None,
+            "objects": m.get("objects"),
+            "Song": {"ID": sub(m, "Song").get("id"), "Name": sub(m, "Song").get("name")},
+            "Publisher": {"name": sub(m, "Publisher").get("name")},
+        },
+    }
 
 
 def is_manual(lid):

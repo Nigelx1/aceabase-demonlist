@@ -627,7 +627,7 @@ ASK = object()  # level_facts: gdbrowser hasn't been asked yet
 def level_facts(lid, gb=ASK):
     """(name, difficulty) from gdladder / gdbrowser, or None if neither knows the level.
     gb: gdbrowser's answer (gdbrowser_level) when it has been asked already."""
-    gl = curl_json(f"https://gdladder.com/api/levels/{lid}")
+    gl = tool(REPO, "gdlevel").gddl(curl_json(f"https://gdladder.com/api/levels/{lid}"))
     gl = gl if isinstance(gl, dict) and gl.get("ID") else {}
     if gb is ASK:
         gb = gdbrowser_level(lid)

@@ -188,7 +188,7 @@ for lid in level_ids:
     if lid in listed:  # still built: the goal page takes its palette + writeup from here
         print(f"  {lid}  (on the Demonlist - its data comes from demons.js)")
 
-    gl = curl_json(f"https://gdladder.com/api/levels/{lid}") or {}
+    gl = gdlevel().gddl(curl_json(f"https://gdladder.com/api/levels/{lid}")) or {}
     gb = gdbrowser_or_manual(lid)
     if not isinstance(gb, dict) and gb not in (-1, "-1"):  # gdbrowser didn't answer: RobTop's servers
         gb = gd_servers(lid)
@@ -205,7 +205,7 @@ for lid in level_ids:
 
     entry = {
         "name": gb.get("name") or meta.get("Name") or f"Level {lid}",
-        "publisher": gb.get("author") or None,
+        "publisher": gb.get("author") or (meta.get("Publisher") or {}).get("name") or None,
         "difficulty": difficulty,
         "rating": rating,
     }
