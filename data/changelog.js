@@ -31,6 +31,18 @@
 
 window.CHANGELOG = [
   {
+    "date": "2026-12-24",
+    "items": [
+      {
+        "kind": "add",
+        "demon": "Astral Divinity",
+        "demonId": 58811846,
+        "at": 14,
+        "text": "ace's clear"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "items": [
       {

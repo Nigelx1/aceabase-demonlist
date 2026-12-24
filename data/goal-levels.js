@@ -25,15 +25,15 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Long",
       "objects": 15214,
-      "gameVersion": "2.0",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "467339",
         "name": "At the Speed of Light",
         "artist": "Dimrain47",
         "link": "https://geometrydashcontent.b-cdn.net/songs/467339.mp3"
-      }
+      },
+      "gameVersion": "2.0",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/X8-qbbo9Ucw/maxresdefault.jpg",
     "palette": {
@@ -63,15 +63,15 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Long",
       "objects": 24746,
-      "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "467339",
         "name": "At the Speed of Light",
         "artist": "Dimrain47",
         "link": "https://geometrydashcontent.b-cdn.net/songs/467339.mp3"
-      }
+      },
+      "gameVersion": "2.1",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/shOO9UfDvfs/maxresdefault.jpg",
     "palette": {
@@ -101,14 +101,14 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Medium",
       "objects": 20250,
-      "gameVersion": "2.0",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "360804",
         "name": "Iron God: Sakupen Hell Yes RMX",
         "artist": "mr-jazzman"
-      }
+      },
+      "gameVersion": "2.0",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/X-Okj4-o-do/maxresdefault.jpg",
     "palette": {
@@ -138,15 +138,15 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Long",
       "objects": 16107,
-      "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "467339",
         "name": "At the Speed of Light",
         "artist": "Dimrain47",
         "link": "https://geometrydashcontent.b-cdn.net/songs/467339.mp3"
-      }
+      },
+      "gameVersion": "2.1",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/VnRtCK6C50A/maxresdefault.jpg",
     "palette": {
@@ -165,7 +165,7 @@ window.GOAL_LEVELS = {
   },
   "26681070": {
     "name": "Sonic Wave",
-    "publisher": "lsunix",
+    "publisher": "lSunix",
     "difficulty": "Extreme",
     "rating": 29.85,
     "aredlPosition": 403,
@@ -176,14 +176,14 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "XL",
       "objects": 23157,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "574484",
         "name": "F-777 - Sonic Blaster",
         "artist": "F-777"
-      }
+      },
+      "gameVersion": "2.2",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/2ZtYignaojk/maxresdefault.jpg",
     "palette": {
@@ -213,14 +213,14 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "XL",
       "objects": 65535,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "63082",
         "name": "Surface",
         "artist": "Dimrain47"
-      }
+      },
+      "gameVersion": "2.2",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/zmKI2rqyQyU/maxresdefault.jpg",
     "palette": {
@@ -250,14 +250,14 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Long",
       "objects": 65535,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "945695",
         "name": "Tennobyte - Fly Away",
         "artist": "Tennobyte"
-      }
+      },
+      "gameVersion": "2.2",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/mVg8LgrWaYQ/maxresdefault.jpg",
     "palette": {
@@ -287,14 +287,14 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Long",
       "objects": 65535,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "690885",
         "name": "Zaphkiel",
         "artist": "ColchianCat"
-      }
+      },
+      "gameVersion": "2.2",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/CAhcmYJ-qfU/maxresdefault.jpg",
     "palette": {
@@ -324,8 +324,8 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Long",
       "objects": 21269,
-      "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon",
+      "gameVersion": "2.1",
       "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/7Kxm2eOPg5I/maxresdefault.jpg",
@@ -356,15 +356,15 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "XL",
       "objects": 65535,
-      "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "467339",
         "name": "At the Speed of Light",
         "artist": "Dimrain47",
         "link": "https://geometrydashcontent.b-cdn.net/songs/467339.mp3"
-      }
+      },
+      "gameVersion": "2.1",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/xmchFBTzwds/maxresdefault.jpg",
     "palette": {
@@ -394,14 +394,14 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "XL",
       "objects": 31501,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "669275",
         "name": "Within The Sadness (1f1n1ty RMX)",
         "artist": "1f1n1ty"
-      }
+      },
+      "gameVersion": "2.2",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/b6IzIxe3fbY/maxresdefault.jpg",
     "palette": {
@@ -419,43 +419,6 @@ window.GOAL_LEVELS = {
       "auto": true
     }
   },
-  "58811846": {
-    "name": "Astral Divinity",
-    "publisher": "Knobbelboy",
-    "difficulty": "Extreme",
-    "rating": 27.15,
-    "aredlPosition": 617,
-    "levelId": 58811846,
-    "description": "A god does not fear death. Update: Level optimized by GD Endy. Objects reduced by ~50%",
-    "requirementPercent": 100,
-    "videoUrl": "https://www.youtube.com/watch?v=fBk2qoAL7dw",
-    "gd": {
-      "length": "Long",
-      "objects": 65535,
-      "gameVersion": "2.2",
-      "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
-      "song": {
-        "id": "732596",
-        "name": "lia;quo?Crystal Corruption??Nightcore Edit?",
-        "artist": "liaquo"
-      }
-    },
-    "thumbnailUrl": "https://i.ytimg.com/vi/fBk2qoAL7dw/maxresdefault.jpg",
-    "palette": {
-      "accent": "#b11ff9",
-      "deep": "#2e0f3e",
-      "wash": "#f8f2fb",
-      "mist": "#ede2f3",
-      "onAccent": "#ffffff",
-      "ink": "#3a1f47"
-    },
-    "writeup": {
-      "text": "Verified twice, under two names. knobbelboy's long-awaited solo level was first teased as God Eater in 2017, with a preview so hyped it became one of the most reuploaded videos in Geometry Dash. He verified it in January 2019 after a break to treat a kidney stone, lost it to a copyright takedown that June, then replaced the art, renamed it Astral Divinity and verified the whole thing again in December 2019. Gorgeous to look at - its gameplay and performance are another story, though GD Endy's 2023 update cut its object count roughly in half.",
-      "source": "Geometry Dash Wiki",
-      "url": "https://geometrydash.wiki.gg/wiki/Astral_Divinity"
-    }
-  },
   "68668045": {
     "name": "Congregation",
     "publisher": "Presta",
@@ -469,15 +432,15 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "XL",
       "objects": 17568,
-      "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "895761",
         "name": "Purgatori",
         "artist": "Koraii",
         "link": "https://geometrydashcontent.b-cdn.net/songs/895761.mp3"
-      }
+      },
+      "gameVersion": "2.1",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/Fuxe0O10s-E/maxresdefault.jpg",
     "palette": {
@@ -503,10 +466,10 @@ window.GOAL_LEVELS = {
     "description": "i give up",
     "requirementPercent": 100,
     "gd": {
+      "inGameDifficulty": "Insane",
       "length": "Short",
       "objects": 10900,
       "gameVersion": "2.1",
-      "inGameDifficulty": "Insane",
       "stars": 0,
       "song": {
         "id": "818027",
@@ -533,14 +496,14 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Long",
       "objects": 39561,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "1004589",
         "name": "Sweater Weather (Dako Remix)",
         "artist": "d3codeftw"
-      }
+      },
+      "gameVersion": "2.2",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/sVjC-qvuSTc/maxresdefault.jpg",
     "palette": {
@@ -570,14 +533,14 @@ window.GOAL_LEVELS = {
     "gd": {
       "length": "Medium",
       "objects": 65535,
-      "gameVersion": "2.2",
       "inGameDifficulty": "Extreme Demon",
-      "stars": 10,
       "song": {
         "id": "1147187",
         "name": "Cerebral Cobweb (okuu remix) (edited)",
         "artist": "OkuU-o"
-      }
+      },
+      "gameVersion": "2.2",
+      "stars": 10
     },
     "thumbnailUrl": "https://i.ytimg.com/vi/9L86d9x0ZG8/maxresdefault.jpg",
     "palette": {
@@ -604,9 +567,9 @@ window.GOAL_LEVELS = {
     "requirementPercent": 100,
     "videoUrl": "https://www.youtube.com/watch?v=7j1JSTXHbrY",
     "gd": {
+      "inGameDifficulty": "Insane",
       "length": "XL",
       "gameVersion": "2.2",
-      "inGameDifficulty": "Insane",
       "stars": 0,
       "song": {
         "id": "1233480",
@@ -638,10 +601,10 @@ window.GOAL_LEVELS = {
     "description": "Insane Demon version of Solar Flare",
     "requirementPercent": 100,
     "gd": {
+      "inGameDifficulty": "Insane",
       "length": "Long",
       "objects": 63250,
       "gameVersion": "2.2",
-      "inGameDifficulty": "Insane",
       "stars": 0,
       "song": {
         "id": "493898",

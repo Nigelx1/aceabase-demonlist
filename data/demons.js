@@ -492,7 +492,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 581
+    "aredlPosition": 582
   },
   {
     "id": 38235367,
@@ -525,11 +525,48 @@ window.DEMONS = [
       "gameVersion": "2.1",
       "inGameDifficulty": "Extreme Demon"
     },
-    "aredlPosition": 591
+    "aredlPosition": 592
+  },
+  {
+    "id": 58811846,
+    "position": 14,
+    "name": "Astral Divinity",
+    "difficulty": "Extreme",
+    "rating": 27.15,
+    "publisher": "Knobbelboy",
+    "creators": [
+      "Knobbelboy"
+    ],
+    "verifier": "ace",
+    "videoUrl": "https://www.youtube.com/watch?v=fBk2qoAL7dw",
+    "thumbnailUrl": "https://i.ytimg.com/vi/fBk2qoAL7dw/maxresdefault.jpg",
+    "levelId": 58811846,
+    "description": "A god does not fear death. Update: Level optimized by GD Endy. Objects reduced by ~50%",
+    "requirementPercent": 100,
+    "records": [
+      {
+        "player": "ace",
+        "progress": 100,
+        "nationality": "US",
+        "subdivision": null
+      }
+    ],
+    "gd": {
+      "length": "Long",
+      "objects": 147425,
+      "inGameDifficulty": "Extreme Demon",
+      "song": {
+        "id": "732596",
+        "name": "lia;quo?Crystal Corruption??Nightcore Edit?",
+        "artist": ""
+      },
+      "songOfficial": false
+    },
+    "aredlPosition": 617
   },
   {
     "id": 27580467,
-    "position": 14,
+    "position": 15,
     "name": "Hatred",
     "difficulty": "Extreme",
     "rating": 26.87,
@@ -564,11 +601,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 654
+    "aredlPosition": 655
   },
   {
     "id": 33387622,
-    "position": 15,
+    "position": 16,
     "name": "SubSonic",
     "difficulty": "Extreme",
     "rating": 26.07,
@@ -603,11 +640,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 684
+    "aredlPosition": 685
   },
   {
     "id": 26133601,
-    "position": 16,
+    "position": 17,
     "name": "Athanatos",
     "difficulty": "Extreme",
     "rating": 25.86,
@@ -641,11 +678,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 731
+    "aredlPosition": 732
   },
   {
     "id": 35448603,
-    "position": 17,
+    "position": 18,
     "name": "Blade of Justice",
     "difficulty": "Extreme",
     "rating": 24.96,
@@ -680,11 +717,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 790
+    "aredlPosition": 791
   },
   {
     "id": 59933468,
-    "position": 18,
+    "position": 19,
     "name": "Fusion Z",
     "difficulty": "Extreme",
     "rating": 24.51,
@@ -718,11 +755,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 836
+    "aredlPosition": 837
   },
   {
     "id": 10565740,
-    "position": 19,
+    "position": 20,
     "name": "Bloodbath",
     "difficulty": "Extreme",
     "rating": 23.97,
@@ -797,11 +834,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 887
+    "aredlPosition": 889
   },
   {
     "id": 48175126,
-    "position": 20,
+    "position": 21,
     "name": "Idols",
     "difficulty": "Extreme",
     "rating": 23.77,
@@ -836,11 +873,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 892
+    "aredlPosition": 894
   },
   {
     "id": 89976481,
-    "position": 21,
+    "position": 22,
     "name": "court circuit",
     "difficulty": "Extreme",
     "rating": 22.67,
@@ -874,11 +911,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1177
+    "aredlPosition": 1179
   },
   {
     "id": 24301797,
-    "position": 22,
+    "position": 23,
     "name": "Falling Up",
     "difficulty": "Extreme",
     "rating": 21.84,
@@ -912,11 +949,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1268
+    "aredlPosition": 1270
   },
   {
     "id": 30219145,
-    "position": 23,
+    "position": 24,
     "name": "HyperSonic",
     "difficulty": "Extreme",
     "rating": 21.01,
@@ -951,11 +988,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1447
+    "aredlPosition": 1449
   },
   {
     "id": 71728635,
-    "position": 24,
+    "position": 25,
     "name": "Helios",
     "difficulty": "Extreme",
     "rating": 21.13,
@@ -989,11 +1026,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1494
+    "aredlPosition": 1496
   },
   {
     "id": 69010770,
-    "position": 25,
+    "position": 26,
     "name": "Dark Odyssey",
     "difficulty": "Extreme",
     "rating": 21.01,
@@ -1028,11 +1065,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1513
+    "aredlPosition": 1515
   },
   {
     "id": 81257586,
-    "position": 26,
+    "position": 27,
     "name": "Anya III",
     "difficulty": "Extreme",
     "rating": 20.87,
@@ -1067,11 +1104,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1545
+    "aredlPosition": 1547
   },
   {
     "id": 3979721,
-    "position": 27,
+    "position": 28,
     "name": "Cataclysm",
     "difficulty": "Extreme",
     "rating": 20.92,
@@ -1119,11 +1156,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1571
+    "aredlPosition": 1573
   },
   {
     "id": 119259720,
-    "position": 28,
+    "position": 29,
     "name": "Without U",
     "difficulty": "Extreme",
     "rating": 20.16,
@@ -1157,11 +1194,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1636
+    "aredlPosition": 1638
   },
   {
     "id": 81148582,
-    "position": 29,
+    "position": 30,
     "name": "Sweater Weather",
     "difficulty": "Extreme",
     "rating": 20.4,
@@ -1203,11 +1240,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1667
+    "aredlPosition": 1669
   },
   {
     "id": 61079355,
-    "position": 30,
+    "position": 31,
     "name": "Acu",
     "difficulty": "Extreme",
     "rating": 20.25,
@@ -1248,11 +1285,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1669
+    "aredlPosition": 1671
   },
   {
     "id": 114933189,
-    "position": 31,
+    "position": 32,
     "name": "Through The Decay",
     "difficulty": "Extreme",
     "rating": 20.11,
@@ -1292,11 +1329,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1671
+    "aredlPosition": 1673
   },
   {
     "id": 72211008,
-    "position": 32,
+    "position": 33,
     "name": "Dragonlocked",
     "difficulty": "Insane",
     "rating": 20.16,
@@ -1324,11 +1361,11 @@ window.DEMONS = [
       "gameVersion": "2.1",
       "inGameDifficulty": "Insane Demon"
     },
-    "aredlPosition": 1634
+    "aredlPosition": 1636
   },
   {
     "id": 80575901,
-    "position": 33,
+    "position": 34,
     "name": "in canon",
     "difficulty": "Insane",
     "rating": 20.05,
@@ -1363,11 +1400,11 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1686
+    "aredlPosition": 1688
   },
   {
     "id": 81043147,
-    "position": 34,
+    "position": 35,
     "name": "Auroral Bloom",
     "difficulty": "Insane",
     "rating": 19.1,
@@ -1405,7 +1442,7 @@ window.DEMONS = [
   },
   {
     "id": 73725400,
-    "position": 35,
+    "position": 36,
     "name": "CraZy III",
     "difficulty": "Insane",
     "rating": 19.08,
@@ -1444,7 +1481,7 @@ window.DEMONS = [
   },
   {
     "id": 139861912,
-    "position": 36,
+    "position": 37,
     "name": "HelioPOSSIBLE",
     "difficulty": "Insane",
     "rating": 17.41,
@@ -1484,7 +1521,7 @@ window.DEMONS = [
   },
   {
     "id": 95383256,
-    "position": 37,
+    "position": 38,
     "name": "Gensouteki",
     "difficulty": "Insane",
     "rating": 18.28,
@@ -1522,7 +1559,7 @@ window.DEMONS = [
   },
   {
     "id": 61137742,
-    "position": 38,
+    "position": 39,
     "name": "Leyak",
     "difficulty": "Insane",
     "rating": 18.14,
@@ -1560,7 +1597,7 @@ window.DEMONS = [
   },
   {
     "id": 59626284,
-    "position": 39,
+    "position": 40,
     "name": "Future Funk II",
     "difficulty": "Insane",
     "rating": 17.85,
@@ -1597,7 +1634,7 @@ window.DEMONS = [
   },
   {
     "id": 37259527,
-    "position": 40,
+    "position": 41,
     "name": "BuTiTi II",
     "difficulty": "Insane",
     "rating": 17.79,
@@ -1654,7 +1691,7 @@ window.DEMONS = [
   },
   {
     "id": 5155022,
-    "position": 41,
+    "position": 42,
     "name": "Acropolis",
     "difficulty": "Insane",
     "rating": 17.2,
@@ -1707,7 +1744,7 @@ window.DEMONS = [
   },
   {
     "id": 14145098,
-    "position": 42,
+    "position": 43,
     "name": "Invisible Deadlocked",
     "difficulty": "Insane",
     "rating": 18.63,
@@ -1740,7 +1777,7 @@ window.DEMONS = [
   },
   {
     "id": 9145341,
-    "position": 43,
+    "position": 44,
     "name": "8o",
     "difficulty": "Insane",
     "rating": 16.91,
@@ -1779,7 +1816,7 @@ window.DEMONS = [
   },
   {
     "id": 63593437,
-    "position": 44,
+    "position": 45,
     "name": "alika",
     "difficulty": "Insane",
     "rating": 17.05,
@@ -1817,7 +1854,7 @@ window.DEMONS = [
   },
   {
     "id": 32885972,
-    "position": 45,
+    "position": 46,
     "name": "Dark Travel",
     "difficulty": "Insane",
     "rating": 16.94,
@@ -1856,7 +1893,7 @@ window.DEMONS = [
   },
   {
     "id": 82824219,
-    "position": 46,
+    "position": 47,
     "name": "MikuMikuMikuMiku",
     "difficulty": "Insane",
     "rating": 17.12,
@@ -1895,7 +1932,7 @@ window.DEMONS = [
   },
   {
     "id": 75078198,
-    "position": 47,
+    "position": 48,
     "name": "Heritage",
     "difficulty": "Insane",
     "rating": 16.67,
@@ -1934,7 +1971,7 @@ window.DEMONS = [
   },
   {
     "id": 59858021,
-    "position": 48,
+    "position": 49,
     "name": "Dream Travel",
     "difficulty": "Insane",
     "rating": 16.79,
@@ -1972,7 +2009,7 @@ window.DEMONS = [
   },
   {
     "id": 4706930,
-    "position": 49,
+    "position": 50,
     "name": "Supersonic",
     "difficulty": "Insane",
     "rating": 16.88,
@@ -2018,7 +2055,7 @@ window.DEMONS = [
   },
   {
     "id": 60619762,
-    "position": 50,
+    "position": 51,
     "name": "Denouement",
     "difficulty": "Insane",
     "rating": 16.59,
@@ -2056,7 +2093,7 @@ window.DEMONS = [
   },
   {
     "id": 72240540,
-    "position": 51,
+    "position": 52,
     "name": "Super Mario Wave",
     "difficulty": "Insane",
     "rating": 16.22,
@@ -2100,7 +2137,7 @@ window.DEMONS = [
   },
   {
     "id": 7054561,
-    "position": 52,
+    "position": 53,
     "name": "Poltergeist",
     "difficulty": "Insane",
     "rating": 15.96,
@@ -2150,7 +2187,7 @@ window.DEMONS = [
   },
   {
     "id": 5232805,
-    "position": 53,
+    "position": 54,
     "name": "Death Note",
     "difficulty": "Insane",
     "rating": 15.92,
@@ -2189,7 +2226,7 @@ window.DEMONS = [
   },
   {
     "id": 4957691,
-    "position": 54,
+    "position": 55,
     "name": "Windy Landscape",
     "difficulty": "Insane",
     "rating": 15.78,
@@ -2234,7 +2271,7 @@ window.DEMONS = [
   },
   {
     "id": 56568010,
-    "position": 55,
+    "position": 56,
     "name": "Magma Bound",
     "difficulty": "Insane",
     "rating": 15.78,
@@ -2285,7 +2322,7 @@ window.DEMONS = [
   },
   {
     "id": 47620786,
-    "position": 56,
+    "position": 57,
     "name": "CraZy II",
     "difficulty": "Insane",
     "rating": 15.3,
@@ -2330,7 +2367,7 @@ window.DEMONS = [
   },
   {
     "id": 89743050,
-    "position": 57,
+    "position": 58,
     "name": "Inane Demon",
     "difficulty": "Insane",
     "rating": 15.29,
@@ -2374,7 +2411,7 @@ window.DEMONS = [
   },
   {
     "id": 4545425,
-    "position": 58,
+    "position": 59,
     "name": "Stalemate",
     "difficulty": "Insane",
     "rating": 15.21,
@@ -2419,7 +2456,7 @@ window.DEMONS = [
   },
   {
     "id": 43945511,
-    "position": 59,
+    "position": 60,
     "name": "Game Time",
     "difficulty": "Insane",
     "rating": 15.07,
